@@ -35,3 +35,7 @@ if(typeof module!=='undefined')Object.assign(module.exports,{prepareLiveN,visibl
 function setStrengthN(s,id,value){let t=s.teams.find(t=>t.id===id),v=Number(value);if(!t||String(value).trim()===''||!Number.isInteger(v)||v<25||v>99)return false;t.r=v;return true}
 function upcomingN(s){scheduleN(s);let c=s.calendar,date=c.queue[0].date;return c.queue.filter(d=>d.date===date).map(d=>{let e=c.events[d.ei],phase=d.phase==='ko'?({16:'Sechzehntelfinale',8:'Achtelfinale',4:'Viertelfinale',2:'Halbfinale',1:'Finale'}[d.pairs.length]||'K.-o.-Phase'):d.phase==='friendly'?'Freundschaftsspiele':'Gruppenphase · Spieltag '+(1+Math.max(0,...e.groups.map(g=>Math.floor(g.games.length/Math.max(1,Math.floor(g.rows.length/2))))));return {name:e.name,phase,pairs:d.pairs.map(p=>({...p,group:d.phase==='group'?'Gruppe '+(p.gi+1):''}))}})}
 if(typeof module!=='undefined')Object.assign(module.exports,{setStrengthN,upcomingN});
+
+function groupStatsN(g,id){let w=0,d=0,l=0;for(let m of g.games){if(m.a!==id&&m.b!==id)continue;let x=m.a===id?m.x:m.y,y=m.a===id?m.y:m.x;if(x>y)w++;else if(x===y)d++;else l++}return {played:w+d+l,w,d,l}}
+function roundNameN(n){return ({16:'Sechzehntelfinale',8:'Achtelfinale',4:'Viertelfinale',2:'Halbfinale',1:'Finale'})[n]||'K.-o.-Phase'}
+if(typeof module!=='undefined')Object.assign(module.exports,{groupStatsN,roundNameN});
