@@ -1,6 +1,6 @@
 'use strict';
 const tagN='3.2.0-national';let bindingN=null,busyN=false,pendingN=false;
-const elN=id=>document.getElementById(id),msgN=t=>elN('statusN').textContent=t;
+const elN=id=>document.getElementById(id),msgN=t=>{elN('statusN').textContent=t;let e=elN('cloudSummaryN');if(e)e.textContent=t};
 function clientN(){return window.parent!==window?window.parent.nationalCloudClient32?.():null}
 async function userN(){let c=clientN();if(!c)throw Error('Bitte über das gemeinsame Startmenü anmelden.');let {data,error}=await c.auth.getUser();if(error||!data?.user)throw Error('Bitte anmelden.');let owner=window.parent.nationalOwner32?.();if(owner&&owner!==data.user.id)throw Error('Benutzerkonto gewechselt.');return [c,data.user.id]}
 function validateN(v){let expected=freshN().teams.map(t=>t.id).sort().join(',');if(v?.version!==1||!Number.isInteger(v.year)||!Array.isArray(v.history)||!Array.isArray(v.teams)||v.teams.map(t=>t.id).sort().join(',')!==expected||v.teams.some(t=>!Number.isFinite(t.r)||!Number.isFinite(t.points)))throw Error('Ungültiger Nationalmannschaftsspielstand.');return v}
