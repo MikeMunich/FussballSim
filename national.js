@@ -29,7 +29,7 @@ if(typeof module!=='undefined')Object.assign(module.exports,{calendarN,scheduleN
 
 // Live preview is transactional: only the completed date replaces the saved state.
 function prepareLiveN(s,rng=Math.random){const after=JSON.parse(JSON.stringify(s));const day=nextN(after,rng);const goals=day.results.map(r=>r.games.map(m=>({a:Array.from({length:m.x},()=>1+Math.floor(rng()*90)).sort((a,b)=>a-b),b:Array.from({length:m.y},()=>1+Math.floor(rng()*90)).sort((a,b)=>a-b)})));return {after,day,goals};}
-function visibleLiveN(l,minute){return l.day.results.map((r,i)=>({name:r.name,phase:r.phase,games:r.games.map((m,j)=>({...m,x:l.goals[i][j].a.filter(t=>t<=minute).length,y:l.goals[i][j].b.filter(t=>t<=minute).length,pen:minute>=90&&m.pen,winner:minute>=90?m.winner:null}))}));}
+function visibleLiveN(l,minute){return l.day.results.map((r,i)=>({name:r.name,phase:r.phase,games:r.games.map((m,j)=>({...m,x:l.goals[i][j].a.filter(t=>t<=minute).length,y:l.goals[i][j].b.filter(t=>t<=minute).length,...(minute<90?{goalMinutes:{a:l.goals[i][j].a.filter(t=>t<=minute),b:l.goals[i][j].b.filter(t=>t<=minute)}}:{}),pen:minute>=90&&m.pen,winner:minute>=90?m.winner:null}))}));}
 if(typeof module!=='undefined')Object.assign(module.exports,{prepareLiveN,visibleLiveN,rankN});
 
 function setStrengthN(s,id,value){let t=s.teams.find(t=>t.id===id),v=Number(value);if(!t||String(value).trim()===''||!Number.isInteger(v)||v<25||v>99)return false;t.r=v;return true}
@@ -44,3 +44,8 @@ function groupLabelN(e,gi){if(e.kind==='nl'&&e.tierGroups){let offset=0;for(let 
 function phaseLabelN(e,d){return d.phase==='ko'?roundNameN(d.pairs.length):d.phase==='friendly'?'Freundschaftsspiele':'Gruppenphase · Spieltag '+(1+Math.max(0,...e.groups.map(g=>Math.floor(g.games.length/Math.max(1,Math.floor(g.rows.length/2))))))}
 function groupedMatchesN(ms){let groups=new Map();for(let m of ms){let k=m.group||'Begegnungen';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(m)}return [...groups]}
 if(typeof module!=='undefined')Object.assign(module.exports,{groupedMatchesN,groupLabelN});
+
+function favoritesN(s){return Array.isArray(s.favorites)?s.favorites.filter(id=>s.teams.some(t=>t.id===id)):s.favorite?[s.favorite]:[]}
+function toggleFavoriteN(s,id){if(!s.teams.some(t=>t.id===id))return false;let f=favoritesN(s);s.favorites=f.includes(id)?f.filter(x=>x!==id):[...f,id];return true}
+function nationEventsN(s,id){return (s.calendar?.events||[]).flatMap((e,i)=>{let gi=e.groups.findIndex(g=>g.rows.some(r=>r.id===id));let next=s.calendar.queue.find(d=>d.ei===i&&d.pairs.some(p=>p.a===id||p.b===id));if(gi<0&&!next&&!e.rounds.some(r=>r.some(m=>m.a===id||m.b===id)))return [];return [{i,name:e.name,group:gi<0?'':groupLabelN(e,gi),rank:gi<0?null:rankN(e.groups[gi].rows).findIndex(r=>r.id===id)+1,next:next?.date,phase:next?phaseLabelN(e,next):'',opponent:next?.pairs.find(p=>p.a===id||p.b===id),completed:!s.calendar.queue.some(d=>d.ei===i)}]})}
+if(typeof module!=='undefined')Object.assign(module.exports,{favoritesN,toggleFavoriteN,nationEventsN});
