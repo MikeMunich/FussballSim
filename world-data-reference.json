@@ -1,0 +1,4604 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "date": "2026-12-20",
+  "clubs": [
+    {
+      "id": "0-0",
+      "name": "FC Augsburg",
+      "rating": 76
+    },
+    {
+      "id": "0-1",
+      "name": "Bayer 04 Leverkusen",
+      "rating": 90
+    },
+    {
+      "id": "0-2",
+      "name": "FC Bayern München",
+      "rating": 97
+    },
+    {
+      "id": "0-3",
+      "name": "Borussia Dortmund",
+      "rating": 92
+    },
+    {
+      "id": "0-4",
+      "name": "Borussia Mönchengladbach",
+      "rating": 77
+    },
+    {
+      "id": "0-5",
+      "name": "Eintracht Frankfurt",
+      "rating": 83
+    },
+    {
+      "id": "0-6",
+      "name": "SV Elversberg",
+      "rating": 70
+    },
+    {
+      "id": "0-7",
+      "name": "SC Freiburg",
+      "rating": 85
+    },
+    {
+      "id": "0-8",
+      "name": "Hamburger SV",
+      "rating": 73
+    },
+    {
+      "id": "0-9",
+      "name": "TSG Hoffenheim",
+      "rating": 85
+    },
+    {
+      "id": "0-10",
+      "name": "1. FC Köln",
+      "rating": 70
+    },
+    {
+      "id": "0-11",
+      "name": "RB Leipzig",
+      "rating": 85
+    },
+    {
+      "id": "0-12",
+      "name": "1. FSV Mainz 05",
+      "rating": 79
+    },
+    {
+      "id": "0-13",
+      "name": "SC Paderborn 07",
+      "rating": 68
+    },
+    {
+      "id": "0-14",
+      "name": "FC Schalke 04",
+      "rating": 70
+    },
+    {
+      "id": "0-15",
+      "name": "VfB Stuttgart",
+      "rating": 84
+    },
+    {
+      "id": "0-16",
+      "name": "1. FC Union Berlin",
+      "rating": 67
+    },
+    {
+      "id": "0-17",
+      "name": "SV Werder Bremen",
+      "rating": 79
+    },
+    {
+      "id": "1-0",
+      "name": "Arminia Bielefeld",
+      "rating": 63
+    },
+    {
+      "id": "1-1",
+      "name": "VfL Bochum",
+      "rating": 73
+    },
+    {
+      "id": "1-2",
+      "name": "Eintracht Braunschweig",
+      "rating": 62
+    },
+    {
+      "id": "1-3",
+      "name": "Energie Cottbus",
+      "rating": 60
+    },
+    {
+      "id": "1-4",
+      "name": "SV Darmstadt 98",
+      "rating": 70
+    },
+    {
+      "id": "1-5",
+      "name": "Dynamo Dresden",
+      "rating": 65
+    },
+    {
+      "id": "1-6",
+      "name": "SpVgg Greuther Fürth",
+      "rating": 64
+    },
+    {
+      "id": "1-7",
+      "name": "Hannover 96",
+      "rating": 72
+    },
+    {
+      "id": "1-8",
+      "name": "1. FC Heidenheim",
+      "rating": 70
+    },
+    {
+      "id": "1-9",
+      "name": "Hertha BSC",
+      "rating": 70
+    },
+    {
+      "id": "1-10",
+      "name": "1. FC Kaiserslautern",
+      "rating": 71
+    },
+    {
+      "id": "1-11",
+      "name": "Karlsruher SC",
+      "rating": 70
+    },
+    {
+      "id": "1-12",
+      "name": "Holstein Kiel",
+      "rating": 69
+    },
+    {
+      "id": "1-13",
+      "name": "1. FC Magdeburg",
+      "rating": 67
+    },
+    {
+      "id": "1-14",
+      "name": "1. FC Nürnberg",
+      "rating": 68
+    },
+    {
+      "id": "1-15",
+      "name": "VfL Osnabrück",
+      "rating": 61
+    },
+    {
+      "id": "1-16",
+      "name": "FC St. Pauli",
+      "rating": 72
+    },
+    {
+      "id": "1-17",
+      "name": "VfL Wolfsburg",
+      "rating": 76
+    },
+    {
+      "id": "2-0",
+      "name": "Alemannia Aachen",
+      "rating": 58
+    },
+    {
+      "id": "2-1",
+      "name": "MSV Duisburg",
+      "rating": 63
+    },
+    {
+      "id": "2-2",
+      "name": "Fortuna Düsseldorf",
+      "rating": 70
+    },
+    {
+      "id": "2-3",
+      "name": "Rot-Weiss Essen",
+      "rating": 62
+    },
+    {
+      "id": "2-4",
+      "name": "SG Sonnenhof Großaspach",
+      "rating": 53
+    },
+    {
+      "id": "2-5",
+      "name": "TSV Havelse",
+      "rating": 54
+    },
+    {
+      "id": "2-6",
+      "name": "TSG Hoffenheim II",
+      "rating": 56
+    },
+    {
+      "id": "2-7",
+      "name": "FC Ingolstadt 04",
+      "rating": 62
+    },
+    {
+      "id": "2-8",
+      "name": "SC Fortuna Köln",
+      "rating": 55
+    },
+    {
+      "id": "2-9",
+      "name": "FC Viktoria Köln",
+      "rating": 59
+    },
+    {
+      "id": "2-10",
+      "name": "SV Waldhof Mannheim",
+      "rating": 58
+    },
+    {
+      "id": "2-11",
+      "name": "SV Meppen",
+      "rating": 56
+    },
+    {
+      "id": "2-12",
+      "name": "SC Preußen Münster",
+      "rating": 64
+    },
+    {
+      "id": "2-13",
+      "name": "SSV Jahn Regensburg",
+      "rating": 61
+    },
+    {
+      "id": "2-14",
+      "name": "Hansa Rostock",
+      "rating": 64
+    },
+    {
+      "id": "2-15",
+      "name": "1. FC Saarbrücken",
+      "rating": 63
+    },
+    {
+      "id": "2-16",
+      "name": "VfB Stuttgart II",
+      "rating": 57
+    },
+    {
+      "id": "2-17",
+      "name": "SC Verl",
+      "rating": 62
+    },
+    {
+      "id": "2-18",
+      "name": "SV Wehen Wiesbaden",
+      "rating": 63
+    },
+    {
+      "id": "2-19",
+      "name": "Würzburger Kickers",
+      "rating": 59
+    },
+    {
+      "id": "3-0",
+      "name": "Hannover 96 II",
+      "rating": 49
+    },
+    {
+      "id": "3-1",
+      "name": "VfB Oldenburg",
+      "rating": 53
+    },
+    {
+      "id": "3-2",
+      "name": "SV Drochtersen/Assel",
+      "rating": 52
+    },
+    {
+      "id": "3-3",
+      "name": "Weiche Flensburg 08",
+      "rating": 48
+    },
+    {
+      "id": "3-4",
+      "name": "1. FC Phönix Lübeck",
+      "rating": 50
+    },
+    {
+      "id": "3-5",
+      "name": "FSV Schöningen",
+      "rating": 43
+    },
+    {
+      "id": "3-6",
+      "name": "Kickers Emden",
+      "rating": 52
+    },
+    {
+      "id": "3-7",
+      "name": "VfB Lübeck",
+      "rating": 51
+    },
+    {
+      "id": "3-8",
+      "name": "Hamburger SV II",
+      "rating": 48
+    },
+    {
+      "id": "3-9",
+      "name": "SSV Jeddeloh II",
+      "rating": 47
+    },
+    {
+      "id": "3-10",
+      "name": "Atlas Delmenhorst",
+      "rating": 45
+    },
+    {
+      "id": "3-11",
+      "name": "Bremer SV",
+      "rating": 43
+    },
+    {
+      "id": "3-12",
+      "name": "Eimsbütteler TV",
+      "rating": 43
+    },
+    {
+      "id": "3-13",
+      "name": "FC St. Pauli II",
+      "rating": 47
+    },
+    {
+      "id": "3-14",
+      "name": "Werder Bremen II",
+      "rating": 49
+    },
+    {
+      "id": "3-15",
+      "name": "HSC Hannover",
+      "rating": 42
+    },
+    {
+      "id": "3-16",
+      "name": "SV Todesfelde",
+      "rating": 45
+    },
+    {
+      "id": "3-17",
+      "name": "Eintracht Norderstedt",
+      "rating": 46
+    },
+    {
+      "id": "4-0",
+      "name": "Rot-Weiß Erfurt",
+      "rating": 53
+    },
+    {
+      "id": "4-1",
+      "name": "Chemnitzer FC",
+      "rating": 52
+    },
+    {
+      "id": "4-2",
+      "name": "Hallescher FC",
+      "rating": 55
+    },
+    {
+      "id": "4-3",
+      "name": "Erzgebirge Aue",
+      "rating": 62
+    },
+    {
+      "id": "4-4",
+      "name": "Greifswalder FC",
+      "rating": 48
+    },
+    {
+      "id": "4-5",
+      "name": "BFC Dynamo",
+      "rating": 52
+    },
+    {
+      "id": "4-6",
+      "name": "VSG Altglienicke",
+      "rating": 51
+    },
+    {
+      "id": "4-7",
+      "name": "1. FC Lok Leipzig",
+      "rating": 56
+    },
+    {
+      "id": "4-8",
+      "name": "Carl Zeiss Jena",
+      "rating": 54
+    },
+    {
+      "id": "4-9",
+      "name": "1. FC Magdeburg II",
+      "rating": 48
+    },
+    {
+      "id": "4-10",
+      "name": "FSV Zwickau",
+      "rating": 51
+    },
+    {
+      "id": "4-11",
+      "name": "BFC Preussen",
+      "rating": 46
+    },
+    {
+      "id": "4-12",
+      "name": "BSG Chemie Leipzig",
+      "rating": 50
+    },
+    {
+      "id": "4-13",
+      "name": "SV Babelsberg 03",
+      "rating": 48
+    },
+    {
+      "id": "4-14",
+      "name": "Hertha BSC II",
+      "rating": 50
+    },
+    {
+      "id": "4-15",
+      "name": "Tasmania Berlin",
+      "rating": 43
+    },
+    {
+      "id": "4-16",
+      "name": "FSV Luckenwalde",
+      "rating": 46
+    },
+    {
+      "id": "4-17",
+      "name": "RSV Eintracht 1949",
+      "rating": 43
+    },
+    {
+      "id": "5-0",
+      "name": "SV Bergisch Gladbach 09",
+      "rating": 43
+    },
+    {
+      "id": "5-1",
+      "name": "1. FC Bocholt",
+      "rating": 49
+    },
+    {
+      "id": "5-2",
+      "name": "VfL Bochum II",
+      "rating": 48
+    },
+    {
+      "id": "5-3",
+      "name": "Bonner SC",
+      "rating": 46
+    },
+    {
+      "id": "5-4",
+      "name": "Borussia Dortmund II",
+      "rating": 55
+    },
+    {
+      "id": "5-5",
+      "name": "FC Gütersloh",
+      "rating": 52
+    },
+    {
+      "id": "5-6",
+      "name": "VfB 03 Hilden",
+      "rating": 43
+    },
+    {
+      "id": "5-7",
+      "name": "1. FC Köln II",
+      "rating": 52
+    },
+    {
+      "id": "5-8",
+      "name": "Sportfreunde Lotte",
+      "rating": 49
+    },
+    {
+      "id": "5-9",
+      "name": "Borussia Mönchengladbach II",
+      "rating": 51
+    },
+    {
+      "id": "5-10",
+      "name": "Rot-Weiß Oberhausen",
+      "rating": 54
+    },
+    {
+      "id": "5-11",
+      "name": "SC Paderborn II",
+      "rating": 48
+    },
+    {
+      "id": "5-12",
+      "name": "Westfalia Rhynern",
+      "rating": 42
+    },
+    {
+      "id": "5-13",
+      "name": "SV Rödinghausen",
+      "rating": 51
+    },
+    {
+      "id": "5-14",
+      "name": "FC Schalke 04 II",
+      "rating": 51
+    },
+    {
+      "id": "5-15",
+      "name": "Sportfreunde Siegen",
+      "rating": 49
+    },
+    {
+      "id": "5-16",
+      "name": "SG Wattenscheid 09",
+      "rating": 45
+    },
+    {
+      "id": "5-17",
+      "name": "SC Wiedenbrück",
+      "rating": 48
+    },
+    {
+      "id": "6-0",
+      "name": "VfR Mannheim",
+      "rating": 46
+    },
+    {
+      "id": "6-1",
+      "name": "Stuttgarter Kickers",
+      "rating": 54
+    },
+    {
+      "id": "6-2",
+      "name": "SGV Heilbronn-Freiberg",
+      "rating": 54
+    },
+    {
+      "id": "6-3",
+      "name": "VfR Aalen",
+      "rating": 48
+    },
+    {
+      "id": "6-4",
+      "name": "FC 08 Homburg",
+      "rating": 52
+    },
+    {
+      "id": "6-5",
+      "name": "Eintracht Trier",
+      "rating": 49
+    },
+    {
+      "id": "6-6",
+      "name": "Kickers Offenbach",
+      "rating": 56
+    },
+    {
+      "id": "6-7",
+      "name": "TSV Steinbach Haiger",
+      "rating": 54
+    },
+    {
+      "id": "6-8",
+      "name": "FSV Frankfurt",
+      "rating": 51
+    },
+    {
+      "id": "6-9",
+      "name": "SC Freiburg II",
+      "rating": 53
+    },
+    {
+      "id": "6-10",
+      "name": "SV Sandhausen",
+      "rating": 60
+    },
+    {
+      "id": "6-11",
+      "name": "FC-Astoria Walldorf",
+      "rating": 48
+    },
+    {
+      "id": "6-12",
+      "name": "Eintracht Frankfurt II",
+      "rating": 50
+    },
+    {
+      "id": "6-13",
+      "name": "SSV Ulm 1846",
+      "rating": 64
+    },
+    {
+      "id": "6-14",
+      "name": "Hessen Kassel",
+      "rating": 51
+    },
+    {
+      "id": "6-15",
+      "name": "1. FC Kaiserslautern II",
+      "rating": 49
+    },
+    {
+      "id": "6-16",
+      "name": "Barockstadt Fulda-Lehnerz",
+      "rating": 49
+    },
+    {
+      "id": "6-17",
+      "name": "1. FSV Mainz 05 II",
+      "rating": 54
+    },
+    {
+      "id": "7-0",
+      "name": "TSV 1860 München",
+      "rating": 65
+    },
+    {
+      "id": "7-1",
+      "name": "1. FC Schweinfurt 05",
+      "rating": 58
+    },
+    {
+      "id": "7-2",
+      "name": "1. FC Nürnberg II",
+      "rating": 51
+    },
+    {
+      "id": "7-3",
+      "name": "SpVgg Unterhaching",
+      "rating": 56
+    },
+    {
+      "id": "7-4",
+      "name": "FV Illertissen",
+      "rating": 54
+    },
+    {
+      "id": "7-5",
+      "name": "DJK Vilzing",
+      "rating": 48
+    },
+    {
+      "id": "7-6",
+      "name": "TSV Aubstadt",
+      "rating": 49
+    },
+    {
+      "id": "7-7",
+      "name": "VfB Eichstätt",
+      "rating": 46
+    },
+    {
+      "id": "7-8",
+      "name": "FC Bayern München II",
+      "rating": 56
+    },
+    {
+      "id": "7-9",
+      "name": "SV Wacker Burghausen",
+      "rating": 51
+    },
+    {
+      "id": "7-10",
+      "name": "SpVgg Ansbach",
+      "rating": 47
+    },
+    {
+      "id": "7-11",
+      "name": "FC Memmingen",
+      "rating": 46
+    },
+    {
+      "id": "7-12",
+      "name": "TSV Buchbach",
+      "rating": 48
+    },
+    {
+      "id": "7-13",
+      "name": "FC Augsburg II",
+      "rating": 50
+    },
+    {
+      "id": "7-14",
+      "name": "SpVgg Bayreuth",
+      "rating": 54
+    },
+    {
+      "id": "7-15",
+      "name": "TSV Schwaben Augsburg",
+      "rating": 46
+    },
+    {
+      "id": "7-16",
+      "name": "SpVgg Greuther Fürth II",
+      "rating": 49
+    },
+    {
+      "id": "7-17",
+      "name": "TSV Landsberg",
+      "rating": 43
+    },
+    {
+      "id": "7-18",
+      "name": "SC Eltersdorf",
+      "rating": 46
+    },
+    {
+      "id": "7-19",
+      "name": "1. FC Kalle",
+      "rating": 50
+    },
+    {
+      "id": "f0-0",
+      "name": "Arsenal",
+      "rating": 97
+    },
+    {
+      "id": "f0-1",
+      "name": "Manchester City",
+      "rating": 94
+    },
+    {
+      "id": "f0-2",
+      "name": "Liverpool",
+      "rating": 92
+    },
+    {
+      "id": "f0-3",
+      "name": "Brighton & Hove Albion",
+      "rating": 89
+    },
+    {
+      "id": "f0-4",
+      "name": "Leeds United",
+      "rating": 82
+    },
+    {
+      "id": "f0-5",
+      "name": "Brentford",
+      "rating": 85
+    },
+    {
+      "id": "f0-6",
+      "name": "Chelsea",
+      "rating": 90
+    },
+    {
+      "id": "f0-7",
+      "name": "Bournemouth",
+      "rating": 89
+    },
+    {
+      "id": "f0-8",
+      "name": "Hull City",
+      "rating": 73
+    },
+    {
+      "id": "f0-9",
+      "name": "Tottenham Hotspur",
+      "rating": 86
+    },
+    {
+      "id": "f0-10",
+      "name": "Aston Villa",
+      "rating": 89
+    },
+    {
+      "id": "f0-11",
+      "name": "Newcastle United",
+      "rating": 89
+    },
+    {
+      "id": "f0-12",
+      "name": "Everton",
+      "rating": 84
+    },
+    {
+      "id": "f0-13",
+      "name": "Coventry City",
+      "rating": 74
+    },
+    {
+      "id": "f0-14",
+      "name": "Nottingham Forest",
+      "rating": 85
+    },
+    {
+      "id": "f0-15",
+      "name": "Fulham",
+      "rating": 79
+    },
+    {
+      "id": "f0-16",
+      "name": "Ipswich Town",
+      "rating": 74
+    },
+    {
+      "id": "f0-17",
+      "name": "Sunderland",
+      "rating": 74
+    },
+    {
+      "id": "f0-18",
+      "name": "Manchester United",
+      "rating": 86
+    },
+    {
+      "id": "f0-19",
+      "name": "Crystal Palace",
+      "rating": 82
+    },
+    {
+      "id": "f1-0",
+      "name": "AS Monaco",
+      "rating": 85
+    },
+    {
+      "id": "f1-1",
+      "name": "Olympique Lyon",
+      "rating": 85
+    },
+    {
+      "id": "f1-2",
+      "name": "Paris FC",
+      "rating": 73
+    },
+    {
+      "id": "f1-3",
+      "name": "LOSC Lille",
+      "rating": 84
+    },
+    {
+      "id": "f1-4",
+      "name": "Stade Rennes",
+      "rating": 73
+    },
+    {
+      "id": "f1-5",
+      "name": "Paris Saint-Germain",
+      "rating": 98
+    },
+    {
+      "id": "f1-6",
+      "name": "Angers SCO",
+      "rating": 68
+    },
+    {
+      "id": "f1-7",
+      "name": "RC Strasbourg",
+      "rating": 83
+    },
+    {
+      "id": "f1-8",
+      "name": "Le Mans FC",
+      "rating": 66
+    },
+    {
+      "id": "f1-9",
+      "name": "AJ Auxerre",
+      "rating": 73
+    },
+    {
+      "id": "f1-10",
+      "name": "Stade Brest",
+      "rating": 78
+    },
+    {
+      "id": "f1-11",
+      "name": "FC Lorient",
+      "rating": 75
+    },
+    {
+      "id": "f1-12",
+      "name": "FC Toulouse",
+      "rating": 79
+    },
+    {
+      "id": "f1-13",
+      "name": "OGC Nice",
+      "rating": 81
+    },
+    {
+      "id": "f1-14",
+      "name": "RC Lens",
+      "rating": 85
+    },
+    {
+      "id": "f1-15",
+      "name": "ESTAC Troyes",
+      "rating": 67
+    },
+    {
+      "id": "f1-16",
+      "name": "Olympique Marseille",
+      "rating": 83
+    },
+    {
+      "id": "f1-17",
+      "name": "Le Havre AC",
+      "rating": 65
+    },
+    {
+      "id": "f2-0",
+      "name": "Lazio Rom",
+      "rating": 86
+    },
+    {
+      "id": "f2-1",
+      "name": "AS Rom",
+      "rating": 89
+    },
+    {
+      "id": "f2-2",
+      "name": "Inter Mailand",
+      "rating": 94
+    },
+    {
+      "id": "f2-3",
+      "name": "AC Mailand",
+      "rating": 90
+    },
+    {
+      "id": "f2-4",
+      "name": "Como 1907",
+      "rating": 88
+    },
+    {
+      "id": "f2-5",
+      "name": "Frosinone",
+      "rating": 69
+    },
+    {
+      "id": "f2-6",
+      "name": "Juventus Turin",
+      "rating": 89
+    },
+    {
+      "id": "f2-7",
+      "name": "FC Bologna",
+      "rating": 86
+    },
+    {
+      "id": "f2-8",
+      "name": "SSC Neapel",
+      "rating": 88
+    },
+    {
+      "id": "f2-9",
+      "name": "Atalanta Bergamo",
+      "rating": 86
+    },
+    {
+      "id": "f2-10",
+      "name": "FC Genua",
+      "rating": 76
+    },
+    {
+      "id": "f2-11",
+      "name": "Cagliari Calcio",
+      "rating": 73
+    },
+    {
+      "id": "f2-12",
+      "name": "FC Turin",
+      "rating": 75
+    },
+    {
+      "id": "f2-13",
+      "name": "AC Monza",
+      "rating": 70
+    },
+    {
+      "id": "f2-14",
+      "name": "US Lecce",
+      "rating": 69
+    },
+    {
+      "id": "f2-15",
+      "name": "AC Florenz",
+      "rating": 82
+    },
+    {
+      "id": "f2-16",
+      "name": "US Sassuolo",
+      "rating": 72
+    },
+    {
+      "id": "f2-17",
+      "name": "Udinese Calcio",
+      "rating": 77
+    },
+    {
+      "id": "f2-18",
+      "name": "Parma Calcio",
+      "rating": 70
+    },
+    {
+      "id": "f2-19",
+      "name": "FC Venedig",
+      "rating": 69
+    },
+    {
+      "id": "f3-0",
+      "name": "FC Barcelona",
+      "rating": 100
+    },
+    {
+      "id": "f3-1",
+      "name": "Real Madrid",
+      "rating": 98
+    },
+    {
+      "id": "f3-2",
+      "name": "Atlético Madrid",
+      "rating": 92
+    },
+    {
+      "id": "f3-3",
+      "name": "Real Betis",
+      "rating": 88
+    },
+    {
+      "id": "f3-4",
+      "name": "FC Sevilla",
+      "rating": 79
+    },
+    {
+      "id": "f3-5",
+      "name": "Athletic Bilbao",
+      "rating": 81
+    },
+    {
+      "id": "f3-6",
+      "name": "Real Sociedad",
+      "rating": 79
+    },
+    {
+      "id": "f3-7",
+      "name": "FC Villarreal",
+      "rating": 87
+    },
+    {
+      "id": "f3-8",
+      "name": "Deportivo Alavés",
+      "rating": 77
+    },
+    {
+      "id": "f3-9",
+      "name": "Racing Santander",
+      "rating": 71
+    },
+    {
+      "id": "f3-10",
+      "name": "CA Osasuna",
+      "rating": 78
+    },
+    {
+      "id": "f3-11",
+      "name": "Deportivo La Coruña",
+      "rating": 72
+    },
+    {
+      "id": "f3-12",
+      "name": "Rayo Vallecano",
+      "rating": 78
+    },
+    {
+      "id": "f3-13",
+      "name": "Espanyol Barcelona",
+      "rating": 75
+    },
+    {
+      "id": "f3-14",
+      "name": "FC Valencia",
+      "rating": 79
+    },
+    {
+      "id": "f3-15",
+      "name": "Celta Vigo",
+      "rating": 82
+    },
+    {
+      "id": "f3-16",
+      "name": "FC Getafe",
+      "rating": 72
+    },
+    {
+      "id": "f3-17",
+      "name": "UD Levante",
+      "rating": 71
+    },
+    {
+      "id": "f3-18",
+      "name": "FC Elche",
+      "rating": 70
+    },
+    {
+      "id": "f3-19",
+      "name": "FC Málaga",
+      "rating": 68
+    },
+    {
+      "id": "f4-0",
+      "name": "Birmingham City",
+      "rating": 72
+    },
+    {
+      "id": "f4-1",
+      "name": "Blackburn Rovers",
+      "rating": 65
+    },
+    {
+      "id": "f4-2",
+      "name": "Bolton Wanderers",
+      "rating": 64
+    },
+    {
+      "id": "f4-3",
+      "name": "Bristol City",
+      "rating": 67
+    },
+    {
+      "id": "f4-4",
+      "name": "Burnley",
+      "rating": 77
+    },
+    {
+      "id": "f4-5",
+      "name": "Cardiff City",
+      "rating": 65
+    },
+    {
+      "id": "f4-6",
+      "name": "Charlton Athletic",
+      "rating": 63
+    },
+    {
+      "id": "f4-7",
+      "name": "Derby County",
+      "rating": 67
+    },
+    {
+      "id": "f4-8",
+      "name": "Lincoln City",
+      "rating": 60
+    },
+    {
+      "id": "f4-9",
+      "name": "Middlesbrough",
+      "rating": 72
+    },
+    {
+      "id": "f4-10",
+      "name": "Millwall",
+      "rating": 68
+    },
+    {
+      "id": "f4-11",
+      "name": "Norwich City",
+      "rating": 71
+    },
+    {
+      "id": "f4-12",
+      "name": "Portsmouth",
+      "rating": 65
+    },
+    {
+      "id": "f4-13",
+      "name": "Preston North End",
+      "rating": 65
+    },
+    {
+      "id": "f4-14",
+      "name": "Queens Park Rangers",
+      "rating": 66
+    },
+    {
+      "id": "f4-15",
+      "name": "Sheffield United",
+      "rating": 74
+    },
+    {
+      "id": "f4-16",
+      "name": "Southampton",
+      "rating": 75
+    },
+    {
+      "id": "f4-17",
+      "name": "Stoke City",
+      "rating": 67
+    },
+    {
+      "id": "f4-18",
+      "name": "Swansea City",
+      "rating": 68
+    },
+    {
+      "id": "f4-19",
+      "name": "Watford",
+      "rating": 69
+    },
+    {
+      "id": "f4-20",
+      "name": "West Bromwich Albion",
+      "rating": 71
+    },
+    {
+      "id": "f4-21",
+      "name": "West Ham United",
+      "rating": 79
+    },
+    {
+      "id": "f4-22",
+      "name": "Wolverhampton Wanderers",
+      "rating": 78
+    },
+    {
+      "id": "f4-23",
+      "name": "Wrexham",
+      "rating": 68
+    },
+    {
+      "id": "f5-0",
+      "name": "FC Annecy",
+      "rating": 62
+    },
+    {
+      "id": "f5-1",
+      "name": "US Boulogne",
+      "rating": 55
+    },
+    {
+      "id": "f5-2",
+      "name": "Clermont Foot",
+      "rating": 64
+    },
+    {
+      "id": "f5-3",
+      "name": "Dijon FCO",
+      "rating": 61
+    },
+    {
+      "id": "f5-4",
+      "name": "USL Dunkerque",
+      "rating": 64
+    },
+    {
+      "id": "f5-5",
+      "name": "Grenoble Foot",
+      "rating": 61
+    },
+    {
+      "id": "f5-6",
+      "name": "EA Guingamp",
+      "rating": 65
+    },
+    {
+      "id": "f5-7",
+      "name": "Stade Laval",
+      "rating": 59
+    },
+    {
+      "id": "f5-8",
+      "name": "FC Metz",
+      "rating": 73
+    },
+    {
+      "id": "f5-9",
+      "name": "Montpellier HSC",
+      "rating": 71
+    },
+    {
+      "id": "f5-10",
+      "name": "AS Nancy",
+      "rating": 62
+    },
+    {
+      "id": "f5-11",
+      "name": "FC Nantes",
+      "rating": 74
+    },
+    {
+      "id": "f5-12",
+      "name": "Pau FC",
+      "rating": 60
+    },
+    {
+      "id": "f5-13",
+      "name": "Red Star FC",
+      "rating": 63
+    },
+    {
+      "id": "f5-14",
+      "name": "Stade Reims",
+      "rating": 73
+    },
+    {
+      "id": "f5-15",
+      "name": "Rodez AF",
+      "rating": 61
+    },
+    {
+      "id": "f5-16",
+      "name": "AS Saint-Étienne",
+      "rating": 74
+    },
+    {
+      "id": "f5-17",
+      "name": "FC Sochaux",
+      "rating": 62
+    },
+    {
+      "id": "f6-0",
+      "name": "SS Arezzo",
+      "rating": 59
+    },
+    {
+      "id": "f6-1",
+      "name": "Ascoli Calcio",
+      "rating": 59
+    },
+    {
+      "id": "f6-2",
+      "name": "US Avellino",
+      "rating": 62
+    },
+    {
+      "id": "f6-3",
+      "name": "Benevento Calcio",
+      "rating": 62
+    },
+    {
+      "id": "f6-4",
+      "name": "Carrarese Calcio",
+      "rating": 61
+    },
+    {
+      "id": "f6-5",
+      "name": "US Catanzaro",
+      "rating": 67
+    },
+    {
+      "id": "f6-6",
+      "name": "Cesena FC",
+      "rating": 66
+    },
+    {
+      "id": "f6-7",
+      "name": "US Cremonese",
+      "rating": 74
+    },
+    {
+      "id": "f6-8",
+      "name": "FC Empoli",
+      "rating": 72
+    },
+    {
+      "id": "f6-9",
+      "name": "Hellas Verona",
+      "rating": 76
+    },
+    {
+      "id": "f6-10",
+      "name": "Juve Stabia",
+      "rating": 64
+    },
+    {
+      "id": "f6-11",
+      "name": "Mantova 1911",
+      "rating": 63
+    },
+    {
+      "id": "f6-12",
+      "name": "Modena FC",
+      "rating": 67
+    },
+    {
+      "id": "f6-13",
+      "name": "Calcio Padova",
+      "rating": 62
+    },
+    {
+      "id": "f6-14",
+      "name": "Palermo FC",
+      "rating": 73
+    },
+    {
+      "id": "f6-15",
+      "name": "Pisa SC",
+      "rating": 74
+    },
+    {
+      "id": "f6-16",
+      "name": "Sampdoria Genua",
+      "rating": 71
+    },
+    {
+      "id": "f6-17",
+      "name": "FC Südtirol",
+      "rating": 63
+    },
+    {
+      "id": "f6-18",
+      "name": "LR Vicenza",
+      "rating": 62
+    },
+    {
+      "id": "f6-19",
+      "name": "Virtus Entella",
+      "rating": 61
+    },
+    {
+      "id": "f7-0",
+      "name": "AD Ceuta",
+      "rating": 60
+    },
+    {
+      "id": "f7-1",
+      "name": "Albacete",
+      "rating": 64
+    },
+    {
+      "id": "f7-2",
+      "name": "Burgos CF",
+      "rating": 65
+    },
+    {
+      "id": "f7-3",
+      "name": "Cádiz CF",
+      "rating": 70
+    },
+    {
+      "id": "f7-4",
+      "name": "CD Castellón",
+      "rating": 64
+    },
+    {
+      "id": "f7-5",
+      "name": "CD Eldense",
+      "rating": 59
+    },
+    {
+      "id": "f7-6",
+      "name": "CD Leganés",
+      "rating": 72
+    },
+    {
+      "id": "f7-7",
+      "name": "CD Tenerife",
+      "rating": 65
+    },
+    {
+      "id": "f7-8",
+      "name": "CE Sabadell",
+      "rating": 59
+    },
+    {
+      "id": "f7-9",
+      "name": "Córdoba CF",
+      "rating": 65
+    },
+    {
+      "id": "f7-10",
+      "name": "FC Andorra",
+      "rating": 62
+    },
+    {
+      "id": "f7-11",
+      "name": "FC Girona",
+      "rating": 77
+    },
+    {
+      "id": "f7-12",
+      "name": "Granada CF",
+      "rating": 72
+    },
+    {
+      "id": "f7-13",
+      "name": "Celta Vigo B",
+      "rating": 59
+    },
+    {
+      "id": "f7-14",
+      "name": "RCD Mallorca",
+      "rating": 77
+    },
+    {
+      "id": "f7-15",
+      "name": "Real Oviedo",
+      "rating": 73
+    },
+    {
+      "id": "f7-16",
+      "name": "Real Sociedad B",
+      "rating": 60
+    },
+    {
+      "id": "f7-17",
+      "name": "Real Valladolid",
+      "rating": 73
+    },
+    {
+      "id": "f7-18",
+      "name": "SD Eibar",
+      "rating": 70
+    },
+    {
+      "id": "f7-19",
+      "name": "Sporting Gijón",
+      "rating": 68
+    },
+    {
+      "id": "f7-20",
+      "name": "UD Almería",
+      "rating": 73
+    },
+    {
+      "id": "f7-21",
+      "name": "UD Las Palmas",
+      "rating": 74
+    },
+    {
+      "id": "f8-0",
+      "name": "Benfica Lissabon",
+      "rating": 94
+    },
+    {
+      "id": "f8-1",
+      "name": "FC Porto",
+      "rating": 92
+    },
+    {
+      "id": "f8-2",
+      "name": "Sporting CP",
+      "rating": 91
+    },
+    {
+      "id": "f8-3",
+      "name": "SC Braga",
+      "rating": 82
+    },
+    {
+      "id": "f8-4",
+      "name": "Vitória Guimarães",
+      "rating": 76
+    },
+    {
+      "id": "f8-5",
+      "name": "FC Famalicão",
+      "rating": 70
+    },
+    {
+      "id": "f8-6",
+      "name": "Gil Vicente",
+      "rating": 73
+    },
+    {
+      "id": "f8-7",
+      "name": "Moreirense",
+      "rating": 68
+    },
+    {
+      "id": "f8-8",
+      "name": "Casa Pia",
+      "rating": 65
+    },
+    {
+      "id": "f8-9",
+      "name": "Estoril Praia",
+      "rating": 65
+    },
+    {
+      "id": "f8-10",
+      "name": "FC Arouca",
+      "rating": 73
+    },
+    {
+      "id": "f8-11",
+      "name": "Rio Ave",
+      "rating": 67
+    },
+    {
+      "id": "f8-12",
+      "name": "Santa Clara",
+      "rating": 70
+    },
+    {
+      "id": "f8-13",
+      "name": "Nacional Funchal",
+      "rating": 65
+    },
+    {
+      "id": "f8-14",
+      "name": "AVS",
+      "rating": 59
+    },
+    {
+      "id": "f8-15",
+      "name": "Estrela Amadora",
+      "rating": 62
+    },
+    {
+      "id": "f8-16",
+      "name": "FC Alverca",
+      "rating": 70
+    },
+    {
+      "id": "f8-17",
+      "name": "CD Tondela",
+      "rating": 60
+    },
+    {
+      "id": "f9-0",
+      "name": "Ajax Amsterdam",
+      "rating": 84
+    },
+    {
+      "id": "f9-1",
+      "name": "PSV Eindhoven",
+      "rating": 92
+    },
+    {
+      "id": "f9-2",
+      "name": "Feyenoord Rotterdam",
+      "rating": 86
+    },
+    {
+      "id": "f9-3",
+      "name": "AZ Alkmaar",
+      "rating": 80
+    },
+    {
+      "id": "f9-4",
+      "name": "FC Twente",
+      "rating": 83
+    },
+    {
+      "id": "f9-5",
+      "name": "FC Utrecht",
+      "rating": 77
+    },
+    {
+      "id": "f9-6",
+      "name": "SC Heerenveen",
+      "rating": 79
+    },
+    {
+      "id": "f9-7",
+      "name": "NEC Nijmegen",
+      "rating": 78
+    },
+    {
+      "id": "f9-8",
+      "name": "Sparta Rotterdam",
+      "rating": 69
+    },
+    {
+      "id": "f9-9",
+      "name": "Go Ahead Eagles",
+      "rating": 74
+    },
+    {
+      "id": "f9-10",
+      "name": "PEC Zwolle",
+      "rating": 65
+    },
+    {
+      "id": "f9-11",
+      "name": "Fortuna Sittard",
+      "rating": 66
+    },
+    {
+      "id": "f9-12",
+      "name": "Heracles Almelo",
+      "rating": 64
+    },
+    {
+      "id": "f9-13",
+      "name": "FC Groningen",
+      "rating": 70
+    },
+    {
+      "id": "f9-14",
+      "name": "NAC Breda",
+      "rating": 63
+    },
+    {
+      "id": "f9-15",
+      "name": "Willem II",
+      "rating": 62
+    },
+    {
+      "id": "f9-16",
+      "name": "Excelsior Rotterdam",
+      "rating": 66
+    },
+    {
+      "id": "f9-17",
+      "name": "Telstar",
+      "rating": 65
+    },
+    {
+      "id": "f10-0",
+      "name": "Club Brügge",
+      "rating": 86
+    },
+    {
+      "id": "f10-1",
+      "name": "RSC Anderlecht",
+      "rating": 74
+    },
+    {
+      "id": "f10-2",
+      "name": "Union Saint-Gilloise",
+      "rating": 88
+    },
+    {
+      "id": "f10-3",
+      "name": "KRC Genk",
+      "rating": 82
+    },
+    {
+      "id": "f10-4",
+      "name": "KAA Gent",
+      "rating": 73
+    },
+    {
+      "id": "f10-5",
+      "name": "Royal Antwerpen",
+      "rating": 78
+    },
+    {
+      "id": "f10-6",
+      "name": "Standard Lüttich",
+      "rating": 68
+    },
+    {
+      "id": "f10-7",
+      "name": "KV Mechelen",
+      "rating": 67
+    },
+    {
+      "id": "f10-8",
+      "name": "Cercle Brügge",
+      "rating": 67
+    },
+    {
+      "id": "f10-9",
+      "name": "OH Leuven",
+      "rating": 64
+    },
+    {
+      "id": "f10-10",
+      "name": "Sporting Charleroi",
+      "rating": 69
+    },
+    {
+      "id": "f10-11",
+      "name": "KVC Westerlo",
+      "rating": 65
+    },
+    {
+      "id": "f10-12",
+      "name": "STVV",
+      "rating": 77
+    },
+    {
+      "id": "f10-13",
+      "name": "FCV Dender",
+      "rating": 61
+    },
+    {
+      "id": "f10-14",
+      "name": "Zulte Waregem",
+      "rating": 62
+    },
+    {
+      "id": "f10-15",
+      "name": "RAAL La Louvière",
+      "rating": 60
+    },
+    {
+      "id": "f11-0",
+      "name": "Galatasaray",
+      "rating": 92
+    },
+    {
+      "id": "f11-1",
+      "name": "Fenerbahçe",
+      "rating": 85
+    },
+    {
+      "id": "f11-2",
+      "name": "Beşiktaş",
+      "rating": 85
+    },
+    {
+      "id": "f11-3",
+      "name": "Trabzonspor",
+      "rating": 82
+    },
+    {
+      "id": "f11-4",
+      "name": "Başakşehir",
+      "rating": 74
+    },
+    {
+      "id": "f11-5",
+      "name": "Samsunspor",
+      "rating": 75
+    },
+    {
+      "id": "f11-6",
+      "name": "Göztepe",
+      "rating": 79
+    },
+    {
+      "id": "f11-7",
+      "name": "Kasımpaşa",
+      "rating": 68
+    },
+    {
+      "id": "f11-8",
+      "name": "Konyaspor",
+      "rating": 68
+    },
+    {
+      "id": "f11-9",
+      "name": "Alanyaspor",
+      "rating": 67
+    },
+    {
+      "id": "f11-10",
+      "name": "Antalyaspor",
+      "rating": 66
+    },
+    {
+      "id": "f11-11",
+      "name": "Çaykur Rizespor",
+      "rating": 67
+    },
+    {
+      "id": "f11-12",
+      "name": "Gaziantep FK",
+      "rating": 65
+    },
+    {
+      "id": "f11-13",
+      "name": "Kayserispor",
+      "rating": 65
+    },
+    {
+      "id": "f11-14",
+      "name": "Eyüpspor",
+      "rating": 67
+    },
+    {
+      "id": "f11-15",
+      "name": "Kocaelispor",
+      "rating": 64
+    },
+    {
+      "id": "f11-16",
+      "name": "Gençlerbirliği",
+      "rating": 65
+    },
+    {
+      "id": "f11-17",
+      "name": "Fatih Karagümrük",
+      "rating": 61
+    },
+    {
+      "id": "pAT-0",
+      "name": "Salzburg",
+      "rating": 76
+    },
+    {
+      "id": "pAT-1",
+      "name": "Rapid Wien",
+      "rating": 69
+    },
+    {
+      "id": "pAT-2",
+      "name": "Sturm Graz",
+      "rating": 76
+    },
+    {
+      "id": "pAT-3",
+      "name": "Austria Wien",
+      "rating": 65
+    },
+    {
+      "id": "pAT-4",
+      "name": "LASK",
+      "rating": 68
+    },
+    {
+      "id": "pCH-0",
+      "name": "FC Basel",
+      "rating": 76
+    },
+    {
+      "id": "pCH-1",
+      "name": "Young Boys",
+      "rating": 80
+    },
+    {
+      "id": "pCH-2",
+      "name": "FC Zürich",
+      "rating": 69
+    },
+    {
+      "id": "pCH-3",
+      "name": "Lugano",
+      "rating": 78
+    },
+    {
+      "id": "pCH-4",
+      "name": "Servette",
+      "rating": 72
+    },
+    {
+      "id": "pSC-0",
+      "name": "Celtic Glasgow",
+      "rating": 83
+    },
+    {
+      "id": "pSC-1",
+      "name": "Rangers",
+      "rating": 83
+    },
+    {
+      "id": "pSC-2",
+      "name": "Aberdeen",
+      "rating": 65
+    },
+    {
+      "id": "pSC-3",
+      "name": "Hearts",
+      "rating": 68
+    },
+    {
+      "id": "pSC-4",
+      "name": "Hibernian",
+      "rating": 65
+    },
+    {
+      "id": "pGR-0",
+      "name": "Olympiakos",
+      "rating": 87
+    },
+    {
+      "id": "pGR-1",
+      "name": "Panathinaikos",
+      "rating": 83
+    },
+    {
+      "id": "pGR-2",
+      "name": "PAOK",
+      "rating": 81
+    },
+    {
+      "id": "pGR-3",
+      "name": "AEK",
+      "rating": 80
+    },
+    {
+      "id": "pGR-4",
+      "name": "Aris",
+      "rating": 67
+    },
+    {
+      "id": "pCZ-0",
+      "name": "Sparta Prag",
+      "rating": 70
+    },
+    {
+      "id": "pCZ-1",
+      "name": "Slavia Prag",
+      "rating": 86
+    },
+    {
+      "id": "pCZ-2",
+      "name": "Viktoria Pilsen",
+      "rating": 79
+    },
+    {
+      "id": "pCZ-3",
+      "name": "Baník Ostrava",
+      "rating": 68
+    },
+    {
+      "id": "pDK-0",
+      "name": "FC Kopenhagen",
+      "rating": 83
+    },
+    {
+      "id": "pDK-1",
+      "name": "Midtjylland",
+      "rating": 81
+    },
+    {
+      "id": "pDK-2",
+      "name": "Brøndby",
+      "rating": 73
+    },
+    {
+      "id": "pDK-3",
+      "name": "Nordsjælland",
+      "rating": 70
+    },
+    {
+      "id": "pNO-0",
+      "name": "Bodø/Glimt",
+      "rating": 86
+    },
+    {
+      "id": "pNO-1",
+      "name": "Molde",
+      "rating": 75
+    },
+    {
+      "id": "pNO-2",
+      "name": "Rosenborg",
+      "rating": 68
+    },
+    {
+      "id": "pNO-3",
+      "name": "Brann",
+      "rating": 73
+    },
+    {
+      "id": "pSE-0",
+      "name": "Malmö FF",
+      "rating": 75
+    },
+    {
+      "id": "pSE-1",
+      "name": "Djurgården",
+      "rating": 70
+    },
+    {
+      "id": "pSE-2",
+      "name": "AIK",
+      "rating": 67
+    },
+    {
+      "id": "pSE-3",
+      "name": "Hammarby",
+      "rating": 70
+    },
+    {
+      "id": "pPL-0",
+      "name": "Legia Warschau",
+      "rating": 73
+    },
+    {
+      "id": "pPL-1",
+      "name": "Lech Posen",
+      "rating": 75
+    },
+    {
+      "id": "pPL-2",
+      "name": "Raków",
+      "rating": 74
+    },
+    {
+      "id": "pPL-3",
+      "name": "Jagiellonia",
+      "rating": 72
+    },
+    {
+      "id": "pHR-0",
+      "name": "Dinamo Zagreb",
+      "rating": 78
+    },
+    {
+      "id": "pHR-1",
+      "name": "Hajduk Split",
+      "rating": 73
+    },
+    {
+      "id": "pHR-2",
+      "name": "Rijeka",
+      "rating": 72
+    },
+    {
+      "id": "pHR-3",
+      "name": "Osijek",
+      "rating": 65
+    },
+    {
+      "id": "pRS-0",
+      "name": "Roter Stern",
+      "rating": 79
+    },
+    {
+      "id": "pRS-1",
+      "name": "Partizan Belgrad",
+      "rating": 69
+    },
+    {
+      "id": "pRS-2",
+      "name": "TSC Bačka Topola",
+      "rating": 64
+    },
+    {
+      "id": "pRS-3",
+      "name": "Vojvodina",
+      "rating": 64
+    },
+    {
+      "id": "pUA-0",
+      "name": "Dynamo Kiew",
+      "rating": 76
+    },
+    {
+      "id": "pUA-1",
+      "name": "Schachtar Donezk",
+      "rating": 83
+    },
+    {
+      "id": "pUA-2",
+      "name": "Kryvbas",
+      "rating": 65
+    },
+    {
+      "id": "pUA-3",
+      "name": "Polissya",
+      "rating": 66
+    },
+    {
+      "id": "pRO-0",
+      "name": "FCSB",
+      "rating": 74
+    },
+    {
+      "id": "pRO-1",
+      "name": "CFR Cluj",
+      "rating": 71
+    },
+    {
+      "id": "pRO-2",
+      "name": "Rapid Bukarest",
+      "rating": 67
+    },
+    {
+      "id": "pRO-3",
+      "name": "Universitatea Craiova",
+      "rating": 69
+    },
+    {
+      "id": "pHU-0",
+      "name": "Ferencváros",
+      "rating": 77
+    },
+    {
+      "id": "pHU-1",
+      "name": "Puskás Akadémia",
+      "rating": 65
+    },
+    {
+      "id": "pHU-2",
+      "name": "Debrecen",
+      "rating": 61
+    },
+    {
+      "id": "pHU-3",
+      "name": "Paks",
+      "rating": 64
+    },
+    {
+      "id": "pCY-0",
+      "name": "APOEL",
+      "rating": 70
+    },
+    {
+      "id": "pCY-1",
+      "name": "Omonia",
+      "rating": 70
+    },
+    {
+      "id": "pCY-2",
+      "name": "Pafos",
+      "rating": 75
+    },
+    {
+      "id": "pCY-3",
+      "name": "Aris Limassol",
+      "rating": 69
+    },
+    {
+      "id": "pIL-0",
+      "name": "Maccabi Tel Aviv",
+      "rating": 75
+    },
+    {
+      "id": "pIL-1",
+      "name": "Maccabi Haifa",
+      "rating": 73
+    },
+    {
+      "id": "pIL-2",
+      "name": "Hapoel Beer Sheva",
+      "rating": 72
+    },
+    {
+      "id": "pIL-3",
+      "name": "Beitar Jerusalem",
+      "rating": 66
+    },
+    {
+      "id": "pSK-0",
+      "name": "Slovan Bratislava",
+      "rating": 72
+    },
+    {
+      "id": "pSK-1",
+      "name": "Spartak Trnava",
+      "rating": 64
+    },
+    {
+      "id": "pSK-2",
+      "name": "Žilina",
+      "rating": 65
+    },
+    {
+      "id": "pSK-3",
+      "name": "DAC",
+      "rating": 63
+    },
+    {
+      "id": "pSI-0",
+      "name": "Maribor",
+      "rating": 65
+    },
+    {
+      "id": "pSI-1",
+      "name": "Olimpija Ljubljana",
+      "rating": 66
+    },
+    {
+      "id": "pSI-2",
+      "name": "Celje",
+      "rating": 70
+    },
+    {
+      "id": "pSI-3",
+      "name": "Koper",
+      "rating": 60
+    },
+    {
+      "id": "a3-0",
+      "name": "Blau-Weiß Lohne",
+      "rating": 48
+    },
+    {
+      "id": "a3-1",
+      "name": "Eintracht Braunschweig II",
+      "rating": 43
+    },
+    {
+      "id": "a3-2",
+      "name": "FC Verden 04",
+      "rating": 42
+    },
+    {
+      "id": "a3-3",
+      "name": "Germania Egestorf/Langreder",
+      "rating": 43
+    },
+    {
+      "id": "a3-4",
+      "name": "Heeslinger SC",
+      "rating": 44
+    },
+    {
+      "id": "a3-5",
+      "name": "Lüneburger SK Hansa",
+      "rating": 44
+    },
+    {
+      "id": "a3-6",
+      "name": "SC Spelle-Venhaus",
+      "rating": 46
+    },
+    {
+      "id": "a3-7",
+      "name": "BSV Schwarz-Weiß Rehden",
+      "rating": 46
+    },
+    {
+      "id": "a3-8",
+      "name": "SV Wilhelmshaven",
+      "rating": 43
+    },
+    {
+      "id": "a3-9",
+      "name": "VfV Hildesheim",
+      "rating": 47
+    },
+    {
+      "id": "a3-10",
+      "name": "Altona 93",
+      "rating": 48
+    },
+    {
+      "id": "a3-11",
+      "name": "ETSV Hamburg",
+      "rating": 46
+    },
+    {
+      "id": "a3-12",
+      "name": "FC Süderelbe",
+      "rating": 41
+    },
+    {
+      "id": "a3-13",
+      "name": "FC Teutonia 05",
+      "rating": 46
+    },
+    {
+      "id": "a3-14",
+      "name": "Niendorfer TSV",
+      "rating": 44
+    },
+    {
+      "id": "a3-15",
+      "name": "TSV Sasel",
+      "rating": 43
+    },
+    {
+      "id": "a3-16",
+      "name": "TuS Dassendorf",
+      "rating": 48
+    },
+    {
+      "id": "a3-17",
+      "name": "Victoria Hamburg",
+      "rating": 45
+    },
+    {
+      "id": "a3-18",
+      "name": "SV Hemelingen",
+      "rating": 44
+    },
+    {
+      "id": "a3-19",
+      "name": "Brinkumer SV",
+      "rating": 42
+    },
+    {
+      "id": "a3-20",
+      "name": "OSC Bremerhaven",
+      "rating": 43
+    },
+    {
+      "id": "a3-21",
+      "name": "Blumenthaler SV",
+      "rating": 40
+    },
+    {
+      "id": "a3-22",
+      "name": "Leher TS",
+      "rating": 39
+    },
+    {
+      "id": "a3-23",
+      "name": "ESC Geestemünde",
+      "rating": 41
+    },
+    {
+      "id": "a3-24",
+      "name": "FC Kilia Kiel",
+      "rating": 46
+    },
+    {
+      "id": "a3-25",
+      "name": "Holstein Kiel II",
+      "rating": 48
+    },
+    {
+      "id": "a3-26",
+      "name": "VfR Neumünster",
+      "rating": 43
+    },
+    {
+      "id": "a3-27",
+      "name": "Heider SV",
+      "rating": 42
+    },
+    {
+      "id": "a3-28",
+      "name": "SV Eichede",
+      "rating": 45
+    },
+    {
+      "id": "a3-29",
+      "name": "TSB Flensburg",
+      "rating": 42
+    },
+    {
+      "id": "a4-0",
+      "name": "BSV Eintracht Mahlsdorf",
+      "rating": 46
+    },
+    {
+      "id": "a4-1",
+      "name": "Hertha 03 Zehlendorf",
+      "rating": 48
+    },
+    {
+      "id": "a4-2",
+      "name": "FSV Optik Rathenow",
+      "rating": 43
+    },
+    {
+      "id": "a4-3",
+      "name": "Berliner AK 07",
+      "rating": 46
+    },
+    {
+      "id": "a4-4",
+      "name": "SV Sparta Lichtenberg",
+      "rating": 43
+    },
+    {
+      "id": "a4-5",
+      "name": "SV Lichtenberg 47",
+      "rating": 47
+    },
+    {
+      "id": "a4-6",
+      "name": "Füchse Berlin Reinickendorf",
+      "rating": 39
+    },
+    {
+      "id": "a4-7",
+      "name": "SG Union Klosterfelde",
+      "rating": 39
+    },
+    {
+      "id": "a4-8",
+      "name": "FC Anker Wismar",
+      "rating": 43
+    },
+    {
+      "id": "a4-9",
+      "name": "Tennis Borussia Berlin",
+      "rating": 45
+    },
+    {
+      "id": "a4-10",
+      "name": "Hansa Rostock II",
+      "rating": 47
+    },
+    {
+      "id": "a4-11",
+      "name": "FC Mecklenburg Schwerin",
+      "rating": 40
+    },
+    {
+      "id": "a4-12",
+      "name": "TSG Neustrelitz",
+      "rating": 44
+    },
+    {
+      "id": "a4-13",
+      "name": "1. FC Lok Stendal",
+      "rating": 41
+    },
+    {
+      "id": "a4-14",
+      "name": "TuS Makkabi Berlin",
+      "rating": 42
+    },
+    {
+      "id": "a4-15",
+      "name": "VfB Germania Halberstadt",
+      "rating": 47
+    },
+    {
+      "id": "a4-16",
+      "name": "ZFC Meuselwitz",
+      "rating": 48
+    },
+    {
+      "id": "a4-17",
+      "name": "VfB Auerbach",
+      "rating": 47
+    },
+    {
+      "id": "a4-18",
+      "name": "VfL Halle 1896",
+      "rating": 44
+    },
+    {
+      "id": "a4-19",
+      "name": "SC Freital",
+      "rating": 43
+    },
+    {
+      "id": "a4-20",
+      "name": "VFC Plauen",
+      "rating": 47
+    },
+    {
+      "id": "a4-21",
+      "name": "FC Eilenburg",
+      "rating": 48
+    },
+    {
+      "id": "a4-22",
+      "name": "Dynamo Dresden II",
+      "rating": 45
+    },
+    {
+      "id": "a4-23",
+      "name": "SSC Weißenfels",
+      "rating": 40
+    },
+    {
+      "id": "a4-24",
+      "name": "VfB Krieschow",
+      "rating": 44
+    },
+    {
+      "id": "a4-25",
+      "name": "VfB Empor Glauchau",
+      "rating": 40
+    },
+    {
+      "id": "a4-26",
+      "name": "SG Union Sandersdorf",
+      "rating": 42
+    },
+    {
+      "id": "a4-27",
+      "name": "FSV Budissa Bautzen",
+      "rating": 43
+    },
+    {
+      "id": "a4-28",
+      "name": "FC Einheit Wernigerode",
+      "rating": 41
+    },
+    {
+      "id": "a4-29",
+      "name": "FC Einheit Rudolstadt",
+      "rating": 40
+    },
+    {
+      "id": "a5-0",
+      "name": "SpVg Schonnebeck",
+      "rating": 48
+    },
+    {
+      "id": "a5-1",
+      "name": "SSVg Velbert 02",
+      "rating": 48
+    },
+    {
+      "id": "a5-2",
+      "name": "Fortuna Düsseldorf II",
+      "rating": 48
+    },
+    {
+      "id": "a5-3",
+      "name": "SC St. Tönis",
+      "rating": 42
+    },
+    {
+      "id": "a5-4",
+      "name": "1. FC Monheim",
+      "rating": 43
+    },
+    {
+      "id": "a5-5",
+      "name": "SV Sonsbeck",
+      "rating": 42
+    },
+    {
+      "id": "a5-6",
+      "name": "Ratingen 04/19",
+      "rating": 44
+    },
+    {
+      "id": "a5-7",
+      "name": "Wuppertaler SV",
+      "rating": 48
+    },
+    {
+      "id": "a5-8",
+      "name": "Sportfreunde Baumberg",
+      "rating": 45
+    },
+    {
+      "id": "a5-9",
+      "name": "KFC Uerdingen 05",
+      "rating": 46
+    },
+    {
+      "id": "a5-10",
+      "name": "FC Wegberg-Beeck",
+      "rating": 47
+    },
+    {
+      "id": "a5-11",
+      "name": "SSV Merten",
+      "rating": 43
+    },
+    {
+      "id": "a5-12",
+      "name": "SC Fortuna Köln II",
+      "rating": 44
+    },
+    {
+      "id": "a5-13",
+      "name": "SpVg Frechen 20",
+      "rating": 43
+    },
+    {
+      "id": "a5-14",
+      "name": "1. FC Düren",
+      "rating": 47
+    },
+    {
+      "id": "a5-15",
+      "name": "VfL Vichttal",
+      "rating": 43
+    },
+    {
+      "id": "a5-16",
+      "name": "SV Eintracht Hohkeppel",
+      "rating": 47
+    },
+    {
+      "id": "a5-17",
+      "name": "Siegburger SV 04",
+      "rating": 44
+    },
+    {
+      "id": "a5-18",
+      "name": "FC Hennef 05",
+      "rating": 42
+    },
+    {
+      "id": "a5-19",
+      "name": "FC Hürth",
+      "rating": 40
+    },
+    {
+      "id": "a5-20",
+      "name": "1. FC Gievenbeck",
+      "rating": 46
+    },
+    {
+      "id": "a5-21",
+      "name": "Rot-Weiß Maaslingen",
+      "rating": 42
+    },
+    {
+      "id": "a5-22",
+      "name": "Arminia Bielefeld II",
+      "rating": 46
+    },
+    {
+      "id": "a5-23",
+      "name": "SpVgg Vreden",
+      "rating": 43
+    },
+    {
+      "id": "a5-24",
+      "name": "FC Eintracht Rheine",
+      "rating": 44
+    },
+    {
+      "id": "a5-25",
+      "name": "SC Preußen Münster II",
+      "rating": 46
+    },
+    {
+      "id": "a5-26",
+      "name": "TSG Sprockhövel",
+      "rating": 45
+    },
+    {
+      "id": "a5-27",
+      "name": "SV Lippstadt 08",
+      "rating": 47
+    },
+    {
+      "id": "a5-28",
+      "name": "ASC 09 Dortmund",
+      "rating": 46
+    },
+    {
+      "id": "a5-29",
+      "name": "SpVgg Erkenschwick",
+      "rating": 44
+    },
+    {
+      "id": "a6-0",
+      "name": "Eintracht Stadtallendorf",
+      "rating": 47
+    },
+    {
+      "id": "a6-1",
+      "name": "SV Unter-Flockenbach",
+      "rating": 42
+    },
+    {
+      "id": "a6-2",
+      "name": "Türk Gücü Friedberg",
+      "rating": 45
+    },
+    {
+      "id": "a6-3",
+      "name": "SV Darmstadt 98 II",
+      "rating": 45
+    },
+    {
+      "id": "a6-4",
+      "name": "SV Rot-Weiß Hadamar",
+      "rating": 41
+    },
+    {
+      "id": "a6-5",
+      "name": "FC Bayern Alzenau",
+      "rating": 48
+    },
+    {
+      "id": "a6-6",
+      "name": "FSV Fernwald",
+      "rating": 45
+    },
+    {
+      "id": "a6-7",
+      "name": "VfB Marburg",
+      "rating": 42
+    },
+    {
+      "id": "a6-8",
+      "name": "KSV Baunatal",
+      "rating": 45
+    },
+    {
+      "id": "a6-9",
+      "name": "FC Gießen",
+      "rating": 48
+    },
+    {
+      "id": "a6-10",
+      "name": "TSG Backnang",
+      "rating": 45
+    },
+    {
+      "id": "a6-11",
+      "name": "Bahlinger SC",
+      "rating": 48
+    },
+    {
+      "id": "a6-12",
+      "name": "SSV Reutlingen 05",
+      "rating": 47
+    },
+    {
+      "id": "a6-13",
+      "name": "SV Oberachern",
+      "rating": 44
+    },
+    {
+      "id": "a6-14",
+      "name": "FC 08 Villingen",
+      "rating": 48
+    },
+    {
+      "id": "a6-15",
+      "name": "1. CfR Pforzheim",
+      "rating": 47
+    },
+    {
+      "id": "a6-16",
+      "name": "FC Holzhausen",
+      "rating": 43
+    },
+    {
+      "id": "a6-17",
+      "name": "TSV Essingen",
+      "rating": 42
+    },
+    {
+      "id": "a6-18",
+      "name": "FC Teningen",
+      "rating": 42
+    },
+    {
+      "id": "a6-19",
+      "name": "FC Nöttingen",
+      "rating": 46
+    },
+    {
+      "id": "a6-20",
+      "name": "TuS Mechtersheim",
+      "rating": 44
+    },
+    {
+      "id": "a6-21",
+      "name": "TSV Schott Mainz",
+      "rating": 48
+    },
+    {
+      "id": "a6-22",
+      "name": "SV Gonsenheim",
+      "rating": 46
+    },
+    {
+      "id": "a6-23",
+      "name": "FC Rot-Weiß Koblenz",
+      "rating": 47
+    },
+    {
+      "id": "a6-24",
+      "name": "FK Pirmasens",
+      "rating": 48
+    },
+    {
+      "id": "a6-25",
+      "name": "Wormatia Worms",
+      "rating": 47
+    },
+    {
+      "id": "a6-26",
+      "name": "TuS Koblenz",
+      "rating": 47
+    },
+    {
+      "id": "a6-27",
+      "name": "FC Emmelshausen-Karbach",
+      "rating": 42
+    },
+    {
+      "id": "a6-28",
+      "name": "SV Elversberg II",
+      "rating": 44
+    },
+    {
+      "id": "a6-29",
+      "name": "FC Hertha Wiesbach",
+      "rating": 43
+    },
+    {
+      "id": "a7-0",
+      "name": "ASV Cham",
+      "rating": 44
+    },
+    {
+      "id": "a7-1",
+      "name": "Würzburger FV 04",
+      "rating": 43
+    },
+    {
+      "id": "a7-2",
+      "name": "TSV Kornburg",
+      "rating": 42
+    },
+    {
+      "id": "a7-3",
+      "name": "SSV Jahn Regensburg II",
+      "rating": 45
+    },
+    {
+      "id": "a7-4",
+      "name": "SpVgg Bayern Hof",
+      "rating": 44
+    },
+    {
+      "id": "a7-5",
+      "name": "SV Fortuna Regensburg",
+      "rating": 42
+    },
+    {
+      "id": "a7-6",
+      "name": "FC Eintracht Bamberg",
+      "rating": 48
+    },
+    {
+      "id": "a7-7",
+      "name": "TSV Neudrossenfeld",
+      "rating": 43
+    },
+    {
+      "id": "a7-8",
+      "name": "DJK Gebenbach",
+      "rating": 42
+    },
+    {
+      "id": "a7-9",
+      "name": "SV Viktoria Aschaffenburg",
+      "rating": 48
+    },
+    {
+      "id": "a7-10",
+      "name": "FSV Stadeln",
+      "rating": 42
+    },
+    {
+      "id": "a7-11",
+      "name": "TSV Großbardorf",
+      "rating": 43
+    },
+    {
+      "id": "a7-12",
+      "name": "FC Ingolstadt 04 II",
+      "rating": 47
+    },
+    {
+      "id": "a7-13",
+      "name": "SpVgg SV Weiden",
+      "rating": 44
+    },
+    {
+      "id": "a7-14",
+      "name": "DJK Ammerthal",
+      "rating": 41
+    },
+    {
+      "id": "a7-15",
+      "name": "TSV 1880 Wasserburg",
+      "rating": 42
+    },
+    {
+      "id": "a7-16",
+      "name": "SV Erlbach",
+      "rating": 46
+    },
+    {
+      "id": "a7-17",
+      "name": "FSV Pfaffenhofen",
+      "rating": 40
+    },
+    {
+      "id": "a7-18",
+      "name": "FC Pipinsried",
+      "rating": 47
+    },
+    {
+      "id": "a7-19",
+      "name": "SpVgg Landshut",
+      "rating": 42
+    },
+    {
+      "id": "a7-20",
+      "name": "FC Ismaning",
+      "rating": 43
+    },
+    {
+      "id": "a7-21",
+      "name": "SpVgg Hankofen-Hailing",
+      "rating": 48
+    },
+    {
+      "id": "a7-22",
+      "name": "FC Sportfreunde Schwaig",
+      "rating": 42
+    },
+    {
+      "id": "a7-23",
+      "name": "SV Heimstetten",
+      "rating": 47
+    },
+    {
+      "id": "a7-24",
+      "name": "TSV Kottern",
+      "rating": 43
+    },
+    {
+      "id": "a7-25",
+      "name": "TSV 1860 München II",
+      "rating": 47
+    },
+    {
+      "id": "a7-26",
+      "name": "FC Deisenhofen",
+      "rating": 46
+    },
+    {
+      "id": "a7-27",
+      "name": "TSV 1860 Rosenheim",
+      "rating": 44
+    },
+    {
+      "id": "a7-28",
+      "name": "SV Kirchanschöring",
+      "rating": 44
+    },
+    {
+      "id": "a7-29",
+      "name": "SV Schalding-Heining",
+      "rating": 48
+    },
+    {
+      "id": "a12-0",
+      "name": "Huddersfield Town",
+      "rating": 64
+    },
+    {
+      "id": "a12-1",
+      "name": "Oxford United",
+      "rating": 64
+    },
+    {
+      "id": "a12-2",
+      "name": "Stockport County",
+      "rating": 62
+    },
+    {
+      "id": "a12-3",
+      "name": "Luton Town",
+      "rating": 65
+    },
+    {
+      "id": "a12-4",
+      "name": "Bradford City",
+      "rating": 59
+    },
+    {
+      "id": "a12-5",
+      "name": "Leicester City",
+      "rating": 65
+    },
+    {
+      "id": "a12-6",
+      "name": "Reading",
+      "rating": 61
+    },
+    {
+      "id": "a12-7",
+      "name": "Milton Keynes Dons",
+      "rating": 58
+    },
+    {
+      "id": "a12-8",
+      "name": "Sheffield Wednesday",
+      "rating": 64
+    },
+    {
+      "id": "a12-9",
+      "name": "Cambridge United",
+      "rating": 55
+    },
+    {
+      "id": "a12-10",
+      "name": "Leyton Orient",
+      "rating": 59
+    },
+    {
+      "id": "a12-11",
+      "name": "Plymouth Argyle",
+      "rating": 63
+    },
+    {
+      "id": "a12-12",
+      "name": "Wycombe Wanderers",
+      "rating": 61
+    },
+    {
+      "id": "a12-13",
+      "name": "Stevenage",
+      "rating": 58
+    },
+    {
+      "id": "a12-14",
+      "name": "Notts County",
+      "rating": 57
+    },
+    {
+      "id": "a12-15",
+      "name": "Wigan Athletic",
+      "rating": 61
+    },
+    {
+      "id": "a12-16",
+      "name": "Burton Albion",
+      "rating": 55
+    },
+    {
+      "id": "a12-17",
+      "name": "Mansfield Town",
+      "rating": 57
+    },
+    {
+      "id": "a12-18",
+      "name": "Doncaster Rovers",
+      "rating": 58
+    },
+    {
+      "id": "a12-19",
+      "name": "AFC Wimbledon",
+      "rating": 57
+    },
+    {
+      "id": "a12-20",
+      "name": "Peterborough United",
+      "rating": 61
+    },
+    {
+      "id": "a12-21",
+      "name": "Bromley",
+      "rating": 55
+    },
+    {
+      "id": "a12-22",
+      "name": "Blackpool",
+      "rating": 62
+    },
+    {
+      "id": "a12-23",
+      "name": "Barnsley",
+      "rating": 62
+    },
+    {
+      "id": "a13-0",
+      "name": "Amiens SC",
+      "rating": 63
+    },
+    {
+      "id": "a13-1",
+      "name": "SC Aubagne Air Bel",
+      "rating": 54
+    },
+    {
+      "id": "a13-2",
+      "name": "SC Bastia",
+      "rating": 63
+    },
+    {
+      "id": "a13-3",
+      "name": "Bourg-en-Bresse Péronnas 01",
+      "rating": 54
+    },
+    {
+      "id": "a13-4",
+      "name": "SM Caen",
+      "rating": 63
+    },
+    {
+      "id": "a13-5",
+      "name": "AS Cannes",
+      "rating": 57
+    },
+    {
+      "id": "a13-6",
+      "name": "US Concarneau",
+      "rating": 57
+    },
+    {
+      "id": "a13-7",
+      "name": "FC Fleury 91",
+      "rating": 55
+    },
+    {
+      "id": "a13-8",
+      "name": "VFC La Roche-sur-Yon",
+      "rating": 53
+    },
+    {
+      "id": "a13-9",
+      "name": "Le Puy-en-Velay FC",
+      "rating": 55
+    },
+    {
+      "id": "a13-10",
+      "name": "US Orléans",
+      "rating": 59
+    },
+    {
+      "id": "a13-11",
+      "name": "Paris 13 Atletico",
+      "rating": 55
+    },
+    {
+      "id": "a13-12",
+      "name": "Quevilly Rouen Métropole",
+      "rating": 58
+    },
+    {
+      "id": "a13-13",
+      "name": "FC Rouen 1899",
+      "rating": 59
+    },
+    {
+      "id": "a13-14",
+      "name": "US Thionville Lusitanos",
+      "rating": 54
+    },
+    {
+      "id": "a13-15",
+      "name": "Valenciennes FC",
+      "rating": 61
+    },
+    {
+      "id": "a13-16",
+      "name": "FC Versailles",
+      "rating": 57
+    },
+    {
+      "id": "a13-17",
+      "name": "FC Villefranche-Beaujolais",
+      "rating": 55
+    },
+    {
+      "id": "a14-0",
+      "name": "UC AlbinoLeffe",
+      "rating": 57
+    },
+    {
+      "id": "a14-1",
+      "name": "Alcione Milano",
+      "rating": 55
+    },
+    {
+      "id": "a14-2",
+      "name": "Team Altamura",
+      "rating": 55
+    },
+    {
+      "id": "a14-3",
+      "name": "FC Arzignano Valchiampo",
+      "rating": 54
+    },
+    {
+      "id": "a14-4",
+      "name": "Audace Cerignola",
+      "rating": 59
+    },
+    {
+      "id": "a14-5",
+      "name": "SSC Bari",
+      "rating": 65
+    },
+    {
+      "id": "a14-6",
+      "name": "Barletta",
+      "rating": 54
+    },
+    {
+      "id": "a14-7",
+      "name": "Campobasso FC",
+      "rating": 56
+    },
+    {
+      "id": "a14-8",
+      "name": "AC Carpi",
+      "rating": 56
+    },
+    {
+      "id": "a14-9",
+      "name": "Casarano Calcio",
+      "rating": 55
+    },
+    {
+      "id": "a14-10",
+      "name": "Casertana FC",
+      "rating": 58
+    },
+    {
+      "id": "a14-11",
+      "name": "Catania FC",
+      "rating": 63
+    },
+    {
+      "id": "a14-12",
+      "name": "Cavese 1919",
+      "rating": 56
+    },
+    {
+      "id": "a14-13",
+      "name": "AS Cittadella",
+      "rating": 62
+    },
+    {
+      "id": "a14-14",
+      "name": "Cosenza Calcio",
+      "rating": 63
+    },
+    {
+      "id": "a14-15",
+      "name": "FC Crotone",
+      "rating": 62
+    },
+    {
+      "id": "a14-16",
+      "name": "Delfino Pescara",
+      "rating": 64
+    },
+    {
+      "id": "a14-17",
+      "name": "Calcio Foggia",
+      "rating": 61
+    },
+    {
+      "id": "a14-18",
+      "name": "FC Forlì",
+      "rating": 54
+    },
+    {
+      "id": "a14-19",
+      "name": "AS Giana Erminio",
+      "rating": 55
+    },
+    {
+      "id": "a14-20",
+      "name": "US Grosseto",
+      "rating": 55
+    },
+    {
+      "id": "a14-21",
+      "name": "AS Gubbio",
+      "rating": 57
+    },
+    {
+      "id": "a14-22",
+      "name": "Latina Calcio",
+      "rating": 57
+    },
+    {
+      "id": "a14-23",
+      "name": "Calcio Lecco",
+      "rating": 60
+    },
+    {
+      "id": "a14-24",
+      "name": "US Livorno",
+      "rating": 60
+    },
+    {
+      "id": "a14-25",
+      "name": "Novara FC",
+      "rating": 59
+    },
+    {
+      "id": "a14-26",
+      "name": "AC Perugia",
+      "rating": 63
+    },
+    {
+      "id": "a14-27",
+      "name": "FC Pro Vercelli",
+      "rating": 60
+    },
+    {
+      "id": "a14-28",
+      "name": "US Salernitana",
+      "rating": 65
+    },
+    {
+      "id": "a14-29",
+      "name": "Spezia Calcio",
+      "rating": 65
+    },
+    {
+      "id": "a15-0",
+      "name": "AD Mérida",
+      "rating": 58
+    },
+    {
+      "id": "a15-1",
+      "name": "Arenas Club",
+      "rating": 54
+    },
+    {
+      "id": "a15-2",
+      "name": "Barakaldo CF",
+      "rating": 57
+    },
+    {
+      "id": "a15-3",
+      "name": "CD Coria",
+      "rating": 53
+    },
+    {
+      "id": "a15-4",
+      "name": "CD Extremadura",
+      "rating": 55
+    },
+    {
+      "id": "a15-5",
+      "name": "CD Lugo",
+      "rating": 60
+    },
+    {
+      "id": "a15-6",
+      "name": "CD Mirandés",
+      "rating": 64
+    },
+    {
+      "id": "a15-7",
+      "name": "CP Cacereño",
+      "rating": 54
+    },
+    {
+      "id": "a15-8",
+      "name": "Cultural Leonesa",
+      "rating": 60
+    },
+    {
+      "id": "a15-9",
+      "name": "Pontevedra CF",
+      "rating": 59
+    },
+    {
+      "id": "a15-10",
+      "name": "Racing Ferrol",
+      "rating": 63
+    },
+    {
+      "id": "a15-11",
+      "name": "Deportivo Fabril",
+      "rating": 55
+    },
+    {
+      "id": "a15-12",
+      "name": "Real Avilés Industrial",
+      "rating": 55
+    },
+    {
+      "id": "a15-13",
+      "name": "Real Unión",
+      "rating": 57
+    },
+    {
+      "id": "a15-14",
+      "name": "SD Ponferradina",
+      "rating": 61
+    },
+    {
+      "id": "a15-15",
+      "name": "UD Logroñés",
+      "rating": 58
+    },
+    {
+      "id": "a15-16",
+      "name": "UD Ourense",
+      "rating": 54
+    },
+    {
+      "id": "a15-17",
+      "name": "Unionistas Salamanca",
+      "rating": 57
+    },
+    {
+      "id": "a15-18",
+      "name": "Zamora CF",
+      "rating": 56
+    },
+    {
+      "id": "a15-19",
+      "name": "AD Alcorcón",
+      "rating": 62
+    },
+    {
+      "id": "a15-20",
+      "name": "Águilas FC",
+      "rating": 54
+    },
+    {
+      "id": "a15-21",
+      "name": "Algeciras CF",
+      "rating": 57
+    },
+    {
+      "id": "a15-22",
+      "name": "Antequera CF",
+      "rating": 56
+    },
+    {
+      "id": "a15-23",
+      "name": "Atlético Madrileño",
+      "rating": 60
+    },
+    {
+      "id": "a15-24",
+      "name": "CD Teruel",
+      "rating": 54
+    },
+    {
+      "id": "a15-25",
+      "name": "CE Europa",
+      "rating": 55
+    },
+    {
+      "id": "a15-26",
+      "name": "CF Rayo Majadahonda",
+      "rating": 57
+    },
+    {
+      "id": "a15-27",
+      "name": "FC Cartagena",
+      "rating": 62
+    },
+    {
+      "id": "a15-28",
+      "name": "Gimnàstic Tarragona",
+      "rating": 61
+    },
+    {
+      "id": "a15-29",
+      "name": "Real Zaragoza",
+      "rating": 65
+    }
+  ],
+  "nations": [
+    {
+      "id": "ES",
+      "name": "Spanien",
+      "rating": 98
+    },
+    {
+      "id": "FR",
+      "name": "Frankreich",
+      "rating": 96
+    },
+    {
+      "id": "GB-ENG",
+      "name": "England",
+      "rating": 94
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "rating": 92
+    },
+    {
+      "id": "DE",
+      "name": "Deutschland",
+      "rating": 91
+    },
+    {
+      "id": "NL",
+      "name": "Niederlande",
+      "rating": 89
+    },
+    {
+      "id": "IT",
+      "name": "Italien",
+      "rating": 87
+    },
+    {
+      "id": "BE",
+      "name": "Belgien",
+      "rating": 86
+    },
+    {
+      "id": "HR",
+      "name": "Kroatien",
+      "rating": 85
+    },
+    {
+      "id": "CH",
+      "name": "Schweiz",
+      "rating": 83
+    },
+    {
+      "id": "NO",
+      "name": "Norwegen",
+      "rating": 82
+    },
+    {
+      "id": "AT",
+      "name": "Österreich",
+      "rating": 82
+    },
+    {
+      "id": "DK",
+      "name": "Dänemark",
+      "rating": 82
+    },
+    {
+      "id": "SE",
+      "name": "Schweden",
+      "rating": 79
+    },
+    {
+      "id": "PL",
+      "name": "Polen",
+      "rating": 78
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "rating": 78
+    },
+    {
+      "id": "TR",
+      "name": "Türkei",
+      "rating": 80
+    },
+    {
+      "id": "GR",
+      "name": "Griechenland",
+      "rating": 76
+    },
+    {
+      "id": "CZ",
+      "name": "Tschechien",
+      "rating": 76
+    },
+    {
+      "id": "RS",
+      "name": "Serbien",
+      "rating": 77
+    },
+    {
+      "id": "HU",
+      "name": "Ungarn",
+      "rating": 76
+    },
+    {
+      "id": "RO",
+      "name": "Rumänien",
+      "rating": 74
+    },
+    {
+      "id": "SK",
+      "name": "Slowakei",
+      "rating": 73
+    },
+    {
+      "id": "SI",
+      "name": "Slowenien",
+      "rating": 73
+    },
+    {
+      "id": "GB-SCT",
+      "name": "Schottland",
+      "rating": 75
+    },
+    {
+      "id": "GB-WLS",
+      "name": "Wales",
+      "rating": 73
+    },
+    {
+      "id": "IE",
+      "name": "Irland",
+      "rating": 72
+    },
+    {
+      "id": "IS",
+      "name": "Island",
+      "rating": 68
+    },
+    {
+      "id": "FI",
+      "name": "Finnland",
+      "rating": 68
+    },
+    {
+      "id": "AL",
+      "name": "Albanien",
+      "rating": 70
+    },
+    {
+      "id": "GE",
+      "name": "Georgien",
+      "rating": 71
+    },
+    {
+      "id": "BA",
+      "name": "Bosnien",
+      "rating": 69
+    },
+    {
+      "id": "ME",
+      "name": "Montenegro",
+      "rating": 66
+    },
+    {
+      "id": "MK",
+      "name": "Nordmazedonien",
+      "rating": 66
+    },
+    {
+      "id": "BG",
+      "name": "Bulgarien",
+      "rating": 65
+    },
+    {
+      "id": "IL",
+      "name": "Israel",
+      "rating": 69
+    },
+    {
+      "id": "LU",
+      "name": "Luxemburg",
+      "rating": 62
+    },
+    {
+      "id": "EE",
+      "name": "Estland",
+      "rating": 58
+    },
+    {
+      "id": "LV",
+      "name": "Lettland",
+      "rating": 58
+    },
+    {
+      "id": "LT",
+      "name": "Litauen",
+      "rating": 58
+    },
+    {
+      "id": "MD",
+      "name": "Moldau",
+      "rating": 57
+    },
+    {
+      "id": "AM",
+      "name": "Armenien",
+      "rating": 63
+    },
+    {
+      "id": "AZ",
+      "name": "Aserbaidschan",
+      "rating": 60
+    },
+    {
+      "id": "KZ",
+      "name": "Kasachstan",
+      "rating": 62
+    },
+    {
+      "id": "CY",
+      "name": "Zypern",
+      "rating": 61
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "rating": 52
+    },
+    {
+      "id": "AD",
+      "name": "Andorra",
+      "rating": 45
+    },
+    {
+      "id": "SM",
+      "name": "San Marino",
+      "rating": 35
+    },
+    {
+      "id": "LI",
+      "name": "Liechtenstein",
+      "rating": 42
+    },
+    {
+      "id": "FO",
+      "name": "Färöer",
+      "rating": 55
+    },
+    {
+      "id": "GI",
+      "name": "Gibraltar",
+      "rating": 42
+    },
+    {
+      "id": "XK",
+      "name": "Kosovo",
+      "rating": 68
+    },
+    {
+      "id": "GB-NIR",
+      "name": "Nordirland",
+      "rating": 70
+    },
+    {
+      "id": "BY",
+      "name": "Belarus",
+      "rating": 64
+    },
+    {
+      "id": "RU",
+      "name": "Russland",
+      "rating": 76
+    },
+    {
+      "id": "AR",
+      "name": "Argentinien",
+      "rating": 97
+    },
+    {
+      "id": "BR",
+      "name": "Brasilien",
+      "rating": 93
+    },
+    {
+      "id": "UY",
+      "name": "Uruguay",
+      "rating": 86
+    },
+    {
+      "id": "CO",
+      "name": "Kolumbien",
+      "rating": 85
+    },
+    {
+      "id": "EC",
+      "name": "Ecuador",
+      "rating": 81
+    },
+    {
+      "id": "PY",
+      "name": "Paraguay",
+      "rating": 76
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "rating": 75
+    },
+    {
+      "id": "PE",
+      "name": "Peru",
+      "rating": 74
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "rating": 74
+    },
+    {
+      "id": "BO",
+      "name": "Bolivien",
+      "rating": 66
+    },
+    {
+      "id": "MA",
+      "name": "Marokko",
+      "rating": 85
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "rating": 83
+    },
+    {
+      "id": "EG",
+      "name": "Ägypten",
+      "rating": 80
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "rating": 80
+    },
+    {
+      "id": "DZ",
+      "name": "Algerien",
+      "rating": 79
+    },
+    {
+      "id": "CI",
+      "name": "Elfenbeinküste",
+      "rating": 80
+    },
+    {
+      "id": "CM",
+      "name": "Kamerun",
+      "rating": 77
+    },
+    {
+      "id": "TN",
+      "name": "Tunesien",
+      "rating": 76
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "rating": 75
+    },
+    {
+      "id": "ZA",
+      "name": "Südafrika",
+      "rating": 73
+    },
+    {
+      "id": "ML",
+      "name": "Mali",
+      "rating": 74
+    },
+    {
+      "id": "BF",
+      "name": "Burkina Faso",
+      "rating": 73
+    },
+    {
+      "id": "CD",
+      "name": "DR Kongo",
+      "rating": 74
+    },
+    {
+      "id": "AO",
+      "name": "Angola",
+      "rating": 65
+    },
+    {
+      "id": "BJ",
+      "name": "Benin",
+      "rating": 62
+    },
+    {
+      "id": "BW",
+      "name": "Botswana",
+      "rating": 53
+    },
+    {
+      "id": "BI",
+      "name": "Burundi",
+      "rating": 51
+    },
+    {
+      "id": "CV",
+      "name": "Kap Verde",
+      "rating": 70
+    },
+    {
+      "id": "CF",
+      "name": "Zentralafrikanische Republik",
+      "rating": 52
+    },
+    {
+      "id": "TD",
+      "name": "Tschad",
+      "rating": 42
+    },
+    {
+      "id": "KM",
+      "name": "Komoren",
+      "rating": 59
+    },
+    {
+      "id": "CG",
+      "name": "Kongo",
+      "rating": 59
+    },
+    {
+      "id": "DJ",
+      "name": "Dschibuti",
+      "rating": 35
+    },
+    {
+      "id": "GQ",
+      "name": "Äquatorialguinea",
+      "rating": 65
+    },
+    {
+      "id": "ER",
+      "name": "Eritrea",
+      "rating": 35
+    },
+    {
+      "id": "SZ",
+      "name": "Eswatini",
+      "rating": 48
+    },
+    {
+      "id": "ET",
+      "name": "Äthiopien",
+      "rating": 55
+    },
+    {
+      "id": "GA",
+      "name": "Gabun",
+      "rating": 66
+    },
+    {
+      "id": "GM",
+      "name": "Gambia",
+      "rating": 60
+    },
+    {
+      "id": "GN",
+      "name": "Guinea",
+      "rating": 68
+    },
+    {
+      "id": "GW",
+      "name": "Guinea-Bissau",
+      "rating": 58
+    },
+    {
+      "id": "KE",
+      "name": "Kenia",
+      "rating": 60
+    },
+    {
+      "id": "LS",
+      "name": "Lesotho",
+      "rating": 48
+    },
+    {
+      "id": "LR",
+      "name": "Liberia",
+      "rating": 53
+    },
+    {
+      "id": "LY",
+      "name": "Libyen",
+      "rating": 59
+    },
+    {
+      "id": "MG",
+      "name": "Madagaskar",
+      "rating": 60
+    },
+    {
+      "id": "MW",
+      "name": "Malawi",
+      "rating": 54
+    },
+    {
+      "id": "MR",
+      "name": "Mauretanien",
+      "rating": 58
+    },
+    {
+      "id": "MU",
+      "name": "Mauritius",
+      "rating": 42
+    },
+    {
+      "id": "MZ",
+      "name": "Mosambik",
+      "rating": 62
+    },
+    {
+      "id": "NA",
+      "name": "Namibia",
+      "rating": 59
+    },
+    {
+      "id": "NE",
+      "name": "Niger",
+      "rating": 53
+    },
+    {
+      "id": "RW",
+      "name": "Ruanda",
+      "rating": 55
+    },
+    {
+      "id": "ST",
+      "name": "São Tomé und Príncipe",
+      "rating": 39
+    },
+    {
+      "id": "SC",
+      "name": "Seychellen",
+      "rating": 35
+    },
+    {
+      "id": "SL",
+      "name": "Sierra Leone",
+      "rating": 55
+    },
+    {
+      "id": "SO",
+      "name": "Somalia",
+      "rating": 35
+    },
+    {
+      "id": "SS",
+      "name": "Südsudan",
+      "rating": 43
+    },
+    {
+      "id": "SD",
+      "name": "Sudan",
+      "rating": 58
+    },
+    {
+      "id": "TZ",
+      "name": "Tansania",
+      "rating": 60
+    },
+    {
+      "id": "TG",
+      "name": "Togo",
+      "rating": 60
+    },
+    {
+      "id": "UG",
+      "name": "Uganda",
+      "rating": 63
+    },
+    {
+      "id": "ZM",
+      "name": "Sambia",
+      "rating": 67
+    },
+    {
+      "id": "ZW",
+      "name": "Simbabwe",
+      "rating": 61
+    },
+    {
+      "id": "JP",
+      "name": "Japan",
+      "rating": 85
+    },
+    {
+      "id": "KR",
+      "name": "Südkorea",
+      "rating": 82
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "rating": 81
+    },
+    {
+      "id": "AU",
+      "name": "Australien",
+      "rating": 79
+    },
+    {
+      "id": "SA",
+      "name": "Saudi-Arabien",
+      "rating": 75
+    },
+    {
+      "id": "QA",
+      "name": "Katar",
+      "rating": 74
+    },
+    {
+      "id": "UZ",
+      "name": "Usbekistan",
+      "rating": 73
+    },
+    {
+      "id": "IQ",
+      "name": "Irak",
+      "rating": 72
+    },
+    {
+      "id": "AE",
+      "name": "VAE",
+      "rating": 69
+    },
+    {
+      "id": "JO",
+      "name": "Jordanien",
+      "rating": 70
+    },
+    {
+      "id": "CN",
+      "name": "China",
+      "rating": 65
+    },
+    {
+      "id": "OM",
+      "name": "Oman",
+      "rating": 65
+    },
+    {
+      "id": "AF",
+      "name": "Afghanistan",
+      "rating": 45
+    },
+    {
+      "id": "BH",
+      "name": "Bahrain",
+      "rating": 66
+    },
+    {
+      "id": "BD",
+      "name": "Bangladesch",
+      "rating": 40
+    },
+    {
+      "id": "BT",
+      "name": "Bhutan",
+      "rating": 35
+    },
+    {
+      "id": "BN",
+      "name": "Brunei",
+      "rating": 35
+    },
+    {
+      "id": "KH",
+      "name": "Kambodscha",
+      "rating": 43
+    },
+    {
+      "id": "TW",
+      "name": "Chinese Taipei",
+      "rating": 43
+    },
+    {
+      "id": "GU",
+      "name": "Guam",
+      "rating": 35
+    },
+    {
+      "id": "HK",
+      "name": "Hongkong",
+      "rating": 48
+    },
+    {
+      "id": "IN",
+      "name": "Indien",
+      "rating": 55
+    },
+    {
+      "id": "ID",
+      "name": "Indonesien",
+      "rating": 62
+    },
+    {
+      "id": "KP",
+      "name": "Nordkorea",
+      "rating": 62
+    },
+    {
+      "id": "KW",
+      "name": "Kuwait",
+      "rating": 60
+    },
+    {
+      "id": "KG",
+      "name": "Kirgisistan",
+      "rating": 59
+    },
+    {
+      "id": "LA",
+      "name": "Laos",
+      "rating": 35
+    },
+    {
+      "id": "LB",
+      "name": "Libanon",
+      "rating": 60
+    },
+    {
+      "id": "MO",
+      "name": "Macau",
+      "rating": 35
+    },
+    {
+      "id": "MY",
+      "name": "Malaysia",
+      "rating": 55
+    },
+    {
+      "id": "MV",
+      "name": "Malediven",
+      "rating": 40
+    },
+    {
+      "id": "MN",
+      "name": "Mongolei",
+      "rating": 35
+    },
+    {
+      "id": "MM",
+      "name": "Myanmar",
+      "rating": 43
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "rating": 40
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "rating": 35
+    },
+    {
+      "id": "PS",
+      "name": "Palästina",
+      "rating": 60
+    },
+    {
+      "id": "PH",
+      "name": "Philippinen",
+      "rating": 50
+    },
+    {
+      "id": "SG",
+      "name": "Singapur",
+      "rating": 48
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "rating": 35
+    },
+    {
+      "id": "SY",
+      "name": "Syrien",
+      "rating": 65
+    },
+    {
+      "id": "TJ",
+      "name": "Tadschikistan",
+      "rating": 61
+    },
+    {
+      "id": "TH",
+      "name": "Thailand",
+      "rating": 60
+    },
+    {
+      "id": "TL",
+      "name": "Timor-Leste",
+      "rating": 35
+    },
+    {
+      "id": "TM",
+      "name": "Turkmenistan",
+      "rating": 52
+    },
+    {
+      "id": "VN",
+      "name": "Vietnam",
+      "rating": 58
+    },
+    {
+      "id": "YE",
+      "name": "Jemen",
+      "rating": 45
+    },
+    {
+      "id": "US",
+      "name": "USA",
+      "rating": 82
+    },
+    {
+      "id": "MX",
+      "name": "Mexiko",
+      "rating": 82
+    },
+    {
+      "id": "CA",
+      "name": "Kanada",
+      "rating": 79
+    },
+    {
+      "id": "CR",
+      "name": "Costa Rica",
+      "rating": 73
+    },
+    {
+      "id": "PA",
+      "name": "Panama",
+      "rating": 73
+    },
+    {
+      "id": "JM",
+      "name": "Jamaika",
+      "rating": 70
+    },
+    {
+      "id": "HN",
+      "name": "Honduras",
+      "rating": 68
+    },
+    {
+      "id": "SV",
+      "name": "El Salvador",
+      "rating": 64
+    },
+    {
+      "id": "GT",
+      "name": "Guatemala",
+      "rating": 65
+    },
+    {
+      "id": "AI",
+      "name": "Anguilla",
+      "rating": 35
+    },
+    {
+      "id": "AG",
+      "name": "Antigua und Barbuda",
+      "rating": 46
+    },
+    {
+      "id": "AW",
+      "name": "Aruba",
+      "rating": 38
+    },
+    {
+      "id": "BS",
+      "name": "Bahamas",
+      "rating": 35
+    },
+    {
+      "id": "BB",
+      "name": "Barbados",
+      "rating": 42
+    },
+    {
+      "id": "BZ",
+      "name": "Belize",
+      "rating": 40
+    },
+    {
+      "id": "BM",
+      "name": "Bermuda",
+      "rating": 48
+    },
+    {
+      "id": "VG",
+      "name": "Britische Jungferninseln",
+      "rating": 35
+    },
+    {
+      "id": "KY",
+      "name": "Kaimaninseln",
+      "rating": 35
+    },
+    {
+      "id": "CU",
+      "name": "Kuba",
+      "rating": 52
+    },
+    {
+      "id": "CW",
+      "name": "Curaçao",
+      "rating": 65
+    },
+    {
+      "id": "DM",
+      "name": "Dominica",
+      "rating": 35
+    },
+    {
+      "id": "DO",
+      "name": "Dominikanische Republik",
+      "rating": 53
+    },
+    {
+      "id": "GD",
+      "name": "Grenada",
+      "rating": 45
+    },
+    {
+      "id": "GY",
+      "name": "Guyana",
+      "rating": 48
+    },
+    {
+      "id": "HT",
+      "name": "Haiti",
+      "rating": 63
+    },
+    {
+      "id": "MS",
+      "name": "Montserrat",
+      "rating": 39
+    },
+    {
+      "id": "NI",
+      "name": "Nicaragua",
+      "rating": 51
+    },
+    {
+      "id": "PR",
+      "name": "Puerto Rico",
+      "rating": 48
+    },
+    {
+      "id": "KN",
+      "name": "St. Kitts und Nevis",
+      "rating": 45
+    },
+    {
+      "id": "LC",
+      "name": "St. Lucia",
+      "rating": 42
+    },
+    {
+      "id": "VC",
+      "name": "St. Vincent und die Grenadinen",
+      "rating": 42
+    },
+    {
+      "id": "SR",
+      "name": "Suriname",
+      "rating": 59
+    },
+    {
+      "id": "TT",
+      "name": "Trinidad und Tobago",
+      "rating": 62
+    },
+    {
+      "id": "TC",
+      "name": "Turks- und Caicosinseln",
+      "rating": 35
+    },
+    {
+      "id": "VI",
+      "name": "Amerikanische Jungferninseln",
+      "rating": 35
+    },
+    {
+      "id": "NZ",
+      "name": "Neuseeland",
+      "rating": 72
+    },
+    {
+      "id": "FJ",
+      "name": "Fidschi",
+      "rating": 51
+    },
+    {
+      "id": "SB",
+      "name": "Salomonen",
+      "rating": 49
+    },
+    {
+      "id": "NC",
+      "name": "Neukaledonien",
+      "rating": 50
+    },
+    {
+      "id": "AS",
+      "name": "Amerikanisch-Samoa",
+      "rating": 35
+    },
+    {
+      "id": "CK",
+      "name": "Cookinseln",
+      "rating": 35
+    },
+    {
+      "id": "PG",
+      "name": "Papua-Neuguinea",
+      "rating": 45
+    },
+    {
+      "id": "WS",
+      "name": "Samoa",
+      "rating": 38
+    },
+    {
+      "id": "PF",
+      "name": "Tahiti",
+      "rating": 48
+    },
+    {
+      "id": "TO",
+      "name": "Tonga",
+      "rating": 35
+    },
+    {
+      "id": "VU",
+      "name": "Vanuatu",
+      "rating": 46
+    }
+  ]
+}
