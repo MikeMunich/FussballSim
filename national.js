@@ -63,3 +63,26 @@ if(typeof module!=='undefined')Object.assign(module.exports,{recordStrengthN,str
 
 function allTimeN(s,name){let rows=new Map();let get=id=>{if(!rows.has(id))rows.set(id,{id,sp:0,w:0,d:0,l:0,gf:0,ga:0,p:0,titles:0});return rows.get(id)};for(let e of [...s.history,...(s.calendar?.events||[])].filter(e=>e.name===name)){if(e.winner)get(e.winner).titles++;for(let m of e.groups.flatMap(g=>g.games).concat(e.rounds.flat())){let a=get(m.a),b=get(m.b);a.sp++;b.sp++;a.gf+=m.x;a.ga+=m.y;b.gf+=m.y;b.ga+=m.x;if(m.x>m.y){a.w++;b.l++;a.p+=3}else if(m.x<m.y){b.w++;a.l++;b.p+=3}else{a.d++;b.d++;a.p++;b.p++}}}return [...rows.values()].sort((a,b)=>b.p-a.p||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf||a.id.localeCompare(b.id))}
 if(typeof module!=='undefined')module.exports.allTimeN=allTimeN;
+
+function preferredEventN(s){let p=s.preferredCompetition;if(!p)return null;let i=(s.calendar?.events||[]).findIndex(e=>e.name===p.name);if(i<0)return null;let e=s.calendar.events[i],gi=p.nation?e.groups.findIndex(g=>g.rows.some(r=>r.id===p.nation)):e.groups.findIndex((g,j)=>groupLabelN(e,j)===p.group);return {i,name:e.name,group:gi<0?'':groupLabelN(e,gi),gi};}
+function annualStatsN(s,year){let events=[...s.history,...(s.calendar?.events||[])].filter(e=>e.year===year),games=events.flatMap(e=>e.groups.flatMap(g=>g.games).concat(e.rounds.flat()));return {games:games.length,goals:games.reduce((a,m)=>a+m.x+m.y,0),biggest:[...games].sort((a,b)=>Math.abs(b.x-b.y)-Math.abs(a.x-a.y))[0],highest:[...games].sort((a,b)=>b.x+b.y-a.x-a.y)[0],winners:events.filter(e=>e.winner).map(e=>({name:e.name,id:e.winner}))};}
+function medalsN(s,name){let rows=new Map();let add=(id,k)=>{if(!id)return;let r=rows.get(id)||{id,gold:0,silver:0};r[k]++;rows.set(id,r)};for(let e of [...s.history,...(s.calendar?.events||[])]){if(e.name!==name||!e.winner)continue;add(e.winner,'gold');let f=e.kind==='final'?e.rounds.at(-1)?.[0]:null;if(f&&[f.a,f.b].includes(e.winner))add(f.a===e.winner?f.b:f.a,'silver')}return [...rows.values()].sort((a,b)=>b.gold-a.gold||b.silver-a.silver||a.id.localeCompare(b.id))}
+if(typeof module!=='undefined')Object.assign(module.exports,{preferredEventN,annualStatsN,medalsN});
+
+// Lossless local storage codec. Cloud format stays unchanged.
+function packLocalN(s){
+ const ids=s.teams.map(t=>t.id), index=new Map(ids.map((id,i)=>[id,i]));
+ const snapshots=Object.entries(s.strengthHistory||{}).map(([year,row])=>[year,Object.entries(row).map(([id,r])=>[index.has(id)?index.get(id):id,r])]);
+ // Dense snapshots use one value per team; sparse/extended snapshots retain keys.
+ const years=snapshots.map(([y,pairs])=>{let dense=pairs.length===ids.length&&pairs.every(([i],j)=>i===j);return [y,dense?pairs.map(p=>p[1]):pairs,dense?1:0]});
+ const {strengthHistory,...state}=s;
+ return {localFormat:2,state,years,hasStrength:strengthHistory!==undefined};
+}
+function unpackLocalN(v){
+ if(v?.localFormat===undefined)return v;
+ if(v.localFormat!==2||!Array.isArray(v.state?.teams)||!Array.isArray(v.years))throw Error('Unbekanntes lokales Speicherformat');
+ const ids=v.state.teams.map(t=>t.id), state={...v.state};
+ if(v.hasStrength)state.strengthHistory=Object.fromEntries(v.years.map(([y,values,dense])=>{if(!Array.isArray(values)|| (dense&&values.length!==ids.length))throw Error('Ungültiges Stärkearchiv');return [y,Object.fromEntries(dense?values.map((r,i)=>[ids[i],r]):values.map(([i,r])=>[typeof i==='number'?ids[i]:i,r]))]}));
+ return state;
+}
+if(typeof module!=='undefined')Object.assign(module.exports,{packLocalN,unpackLocalN});
