@@ -132,3 +132,12 @@ function advanceCNL(s,c,e,d,ms,date,rng){
  else if(d.label==='Spiel um Platz 3'){e.third=ms[0].winner;enqueue(e.finalists,'Finale')}
  else if(d.label==='Finale'){e.winner=ms[0].winner;e.finalMatch=ms[0]}
 }
+
+// Presentation preferences never alter the sporting calendar or result engine.
+const followCompetitionsN=['Weltmeisterschaft','Europameisterschaft','Nations League','Copa América','Afrika-Cup','Asienmeisterschaft','Gold Cup','CONCACAF Nations League','OFC Nations Cup','Freundschaftsspiele'];
+function followKeyN(name){if(name.startsWith('WM-Qualifikation'))return 'Weltmeisterschaft';if(name.startsWith('EM-Qualifikation'))return 'Europameisterschaft';return name.replace(/-Qualifikation.*$/,'')}
+function followsN(s,name){return !Array.isArray(s.followCompetitions)||s.followCompetitions.includes(followKeyN(name))||!followCompetitionsN.includes(followKeyN(name))}
+function activeUpcomingN(s){return upcomingN(s).filter(d=>followsN(s,d.name))}
+function skipAutomaticN(s,rng=Math.random,limit=500){let count=0,startYear=s.year;while(count<limit&&s.year===startYear&&!activeUpcomingN(s).length){nextN(s,rng);count++}return count}
+function prepareFollowLiveN(s,rng=Math.random){let l=prepareLiveN(s,rng),indices=l.day.results.map((r,i)=>followsN(s,r.name)?i:-1).filter(i=>i>=0);return {...l,day:{...l.day,results:indices.map(i=>l.day.results[i])},goals:indices.map(i=>l.goals[i]),endMinute:indices.some(i=>l.day.results[i].games.some(m=>m.extra))?120:90}}
+if(typeof module!=='undefined')Object.assign(module.exports,{followCompetitionsN,followKeyN,followsN,activeUpcomingN,skipAutomaticN,prepareFollowLiveN});
