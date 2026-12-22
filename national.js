@@ -20,9 +20,97 @@ const continentalFormatsN=[{name:'Copa América',region:'CONMEBOL',firstYear:202
 // Host selection is persisted before qualification; one host, simplified eligibility.
 function hostN(s,year,name,rng=Math.random){let key=name+':'+year;let hosts=s.hosts??={};if(!hosts[key]){let pool=s.teams.filter(t=>(name==='Weltmeisterschaft'||t.region===(continentalFormatsN.find(f=>f.name===name)?.region||'UEFA'))&&t.r>=65);if(!pool.length)pool=s.teams.filter(t=>t.region===continentalFormatsN.find(f=>f.name===name)?.region);hosts[key]=pool[Math.floor(rng()*pool.length)].id}return hosts[key]}
 function venueN(e,d,p){let neutral=e.kind==='final'||((e.kind==='nl'||e.kind==='cnl')&&d.phase==='ko');let host=neutral?e.host:null;let home=neutral?(host===p.a?p.a:host===p.b?p.b:null):p.a;return {neutral,host:host||null,home,adv:home===p.a?5:home===p.b?-5:0}}
-function scheduleN(s,rng=Math.random){let c=calendarN(s);if(c.queue.length)return;let y=s.year;c.events=[];let dates=['03-21','03-25','06-05','06-09','09-05','09-09','10-10','10-14','11-14','11-18'];function add(name,sets,kind,quota,ds=dates,twice=false){let e={year:y,name,kind,quota,groups:sets.map(ids=>({rows:rowsN(ids),games:[]})),rounds:[]};let ei=c.events.push(e)-1;let rounds=sets.map(ids=>rrN(ids,twice));for(let i=0;i<Math.max(...rounds.map(r=>r.length));i++){if(!ds[i])throw Error('Kalender voll');c.queue.push({date:y+'-'+ds[i],ei,phase:'group',pairs:rounds.flatMap((r,gi)=>(r[i]||[]).map(([a,b])=>({a,b,gi})))})}return e}
+function worldQualN(event){
+ return event.kind==='qual'&&/^(EM|WM)-Qualifikation · /.test(event.name);
+}
+function qualificationDayN(event,index){
+ const label='Gruppenphase · Spieltag '+(index+1);
+ if(event.qualLegs!==2)return label;
+ const firstLeg=Math.max(...event.groups.map(g=>rrN(g.rows.map(r=>r.id)).length));
+ return label+' · '+(index<firstLeg?'Hinrunde':'Rückrunde');
+}
+function completeQualCalendarN(s,calendar){
+ if(calendar.qualCalendarVersion===2)return;
+ const used=new Set(calendar.queue.map(d=>d.date));
+ const last=calendar.last?.date||s.year+'-01-01';
+ for(const [ei,event] of calendar.events.entries()){
+  if(!worldQualN(event)||event.qualLegs===2||event.qualified)continue;
+  const queued=calendar.queue.filter(d=>d.ei===ei&&d.phase==='group');
+  if(!queued.length)continue;
+  const pairKey=m=>m.a+':'+m.b;
+  const existing=new Set([...event.groups.flatMap(g=>g.games),...queued.flatMap(d=>d.pairs)].map(pairKey));
+  const rounds=event.groups.map(g=>rrN(g.rows.map(r=>r.id),true));
+  const number=Math.max(...rounds.map(r=>r.length));
+  let date=new Date([last,...queued.map(d=>d.date)].sort().at(-1)+'T00:00:00Z');
+  for(let i=0;i<number;i++){
+   const pairs=rounds.flatMap((rows,gi)=>(rows[i]||[]).map(([a,b])=>({a,b,gi}))).filter(p=>!existing.has(pairKey(p)));
+   if(!pairs.length)continue;
+   let key;
+   do{date.setUTCDate(date.getUTCDate()+1);key=date.toISOString().slice(0,10)}while(used.has(key));
+   if(date.getUTCFullYear()!==s.year)throw Error('Keine Termine für die offenen Qualifikationsspiele im laufenden Jahr.');
+   used.add(key);
+   calendar.queue.push({date:key,ei,phase:'group',pairs});
+  }
+  event.qualLegs=2;
+ }
+ calendar.queue.sort((a,b)=>a.date.localeCompare(b.date));
+ calendar.qualCalendarVersion=2;
+}
+
+// UEFA draw snapshots, in official order. Russia is absent from both draws.
+const nationsDraw2026N=[
+ [['FR','IT','BE','TR'],['DE','NL','RS','GR'],['ES','HR','GB-ENG','CZ'],['PT','DK','NO','GB-WLS']],
+ [['GB-SCT','CH','SI','MK'],['HU','UA','GE','GB-NIR'],['IL','AT','IE','XK'],['PL','BA','RO','SE']],
+ [['AL','FI','BY','SM'],['ME','AM','CY','LV'],['KZ','SK','FO','MD'],['IS','BG','EE','LU']],
+ [['GI','MT','AD'],['LT','AZ','LI']]
+];
+const euroSlots2028N={
+  espfra:['ES','FR'],nedpor:['NL','PT'],noreng:['NO','GB-ENG'],belger:['BE','DE']
+};
+const euroGroups2028N=[
+ ['+espfra','CZ','PL','FO'],['-espfra','IE','MK','AM'],
+ ['+nedpor','SI','IS','BG'],['-noreng','RS','IL','EE'],
+ ['+noreng','SE','RO','BY'],['+belger','GB-WLS','GE','CY'],
+ ['-nedpor','GB-NIR','ME','LU','LT'],['GR','HU','UA','KZ','LI'],
+ ['-belger','TR','SK','SM','AZ'],['DK','CH','GB-SCT','LV','MT'],
+ ['IT','BA','AL','FI','AD'],['HR','AT','XK','MD','GI']
+];
+function euroDraw2028N(s,rng){
+ const slots={};
+ const nations=s.history.find(e=>e.name==='Nations League'&&e.year===2026);
+ const quarters=nations?.rounds[nations.roundLabels?.indexOf('Viertelfinale · Rückspiel')]||[];
+ for(const [key,[a,b]] of Object.entries(euroSlots2028N)){
+  const existing=quarters.find(m=>(m.a===a&&m.b===b||m.a===b&&m.b===a)&&[a,b].includes(m.winner));
+  if(existing){slots[key]={winner:existing.winner,via:'nations'};continue;}
+  // If the simulated Nations League produced different quarter-finals, decide the
+  // published draw slot separately. Clones keep team ratings and points unchanged.
+  const home={...s.teams.find(t=>t.id===a)},away={...s.teams.find(t=>t.id===b)};
+  const first=match(home,away,false,rng,0,5);
+  const second=match(away,home,true,rng,first.y-first.x,5);
+  second.aggregateX=second.x+first.y;second.aggregateY=second.y+first.x;
+  slots[key]={winner:second.winner,via:'slot',first,second};
+ }
+ const groups=euroGroups2028N.map(ids=>ids.map(id=>{
+  if(id[0]!=='+'&&id[0]!=='-')return id;
+  const key=id.slice(1),winner=slots[key].winner;
+  return id[0]==='+'?winner:euroSlots2028N[key].find(team=>team!==winner);
+ }));
+ return {groups,slots};
+}
+
+function scheduleN(s,rng=Math.random){let c=calendarN(s);if(c.queue.length){completeQualCalendarN(s,c);return;}c.qualCalendarVersion=2;let y=s.year;c.events=[];let dates=['03-21','03-25','06-05','06-09','09-05','09-09','10-10','10-14','11-14','11-18'];function add(name,sets,kind,quota,ds=dates,twice=false){let e={year:y,name,kind,quota,groups:sets.map(ids=>({rows:rowsN(ids),games:[]})),rounds:[]};let ei=c.events.push(e)-1;let rounds=sets.map(ids=>rrN(ids,twice));for(let i=0;i<Math.max(...rounds.map(r=>r.length));i++){if(!ds[i])throw Error('Kalender voll');c.queue.push({date:y+'-'+ds[i],ei,phase:'group',pairs:rounds.flatMap((r,gi)=>(r[i]||[]).map(([a,b])=>({a,b,gi})))})}return e}
 let eu=s.teams.filter(t=>t.region==='UEFA').map(t=>t.id);let all=s.teams.map(t=>t.id);let final=y>=2028&&y%2===0;let qualifying=y%2===1;let wm=(y+1)%4===2;
-if(qualifying){let quotas=wm?{UEFA:16,CONMEBOL:6,CAF:10,AFC:9,CONCACAF:6,OFC:1}:{UEFA:24};for(let [region,q] of Object.entries(quotas)){let host=hostN(s,y+1,wm?'Weltmeisterschaft':'Europameisterschaft',rng);let eligible=s.teams.filter(t=>t.region===region);let auto=eligible.some(t=>t.id===host);let ids=mix(eligible.filter(t=>t.id!==host).map(t=>t.id),rng);let e=add((wm?'WM':'EM')+'-Qualifikation · '+region,splitN(ids,Math.ceil(ids.length/6)),'qual',q);if(auto)e.autoHost=host}}else if(final){let name=y%4===0?'Europameisterschaft':'Weltmeisterschaft',n=y%4===0?24:48;let prev=s.history.filter(e=>e.year===y-1&&e.kind==='qual'&&e.name.startsWith(n===24?'EM':'WM'));let ids=prev.flatMap(e=>e.qualified||[]);if(ids.length!==n){let quotas=n===24?{UEFA:24}:{UEFA:16,CONMEBOL:6,CAF:10,AFC:9,CONCACAF:6,OFC:1};ids=Object.entries(quotas).flatMap(([r,q])=>s.teams.filter(t=>t.region===r).sort((a,b)=>b.points-a.points).slice(0,q).map(t=>t.id))}let host=s.hosts?.[name+':'+y];if(!host){host=ids[Math.floor(rng()*ids.length)];(s.hosts??={})[name+':'+y]=host}if(!ids.includes(host)){let region=s.teams.find(t=>t.id===host).region;let i=ids.findLastIndex(id=>s.teams.find(t=>t.id===id).region===region);ids[i<0?ids.length-1:i]=host}let e=add(name,splitN(mix(ids,rng),n/4),'final',n,['06-12','06-17','06-22']);e.host=host;}else{if(!s.tiers){let ids=[...eu].sort((a,b)=>s.teams.find(t=>t.id===b).r-s.teams.find(t=>t.id===a).r);s.tiers=[ids.slice(0,16),ids.slice(16,32),ids.slice(32,48),ids.slice(48)]}let sets=s.tiers.flatMap(ids=>splitN(mix(ids,rng),Math.ceil(ids.length/4)));let e=add('Nations League',sets,'nl',0,dates,true);e.tierGroups=s.tiers.map(ids=>Math.ceil(ids.length/4));e.format=2}
+if(qualifying){let quotas=wm?{UEFA:16,CONMEBOL:6,CAF:10,AFC:9,CONCACAF:6,OFC:1}:{UEFA:24};for(let [region,q] of Object.entries(quotas)){let host=hostN(s,y+1,wm?'Weltmeisterschaft':'Europameisterschaft',rng);let eligible=s.teams.filter(t=>t.region===region);let auto=eligible.some(t=>t.id===host);let ids=mix(eligible.filter(t=>t.id!==host).map(t=>t.id),rng);const official=!wm&&y===2027?euroDraw2028N(s,rng):null;
+ let e=add((wm?'WM':'EM')+'-Qualifikation · '+region,official?.groups||splitN(ids,Math.ceil(ids.length/6)),'qual',q,dates,true);
+ e.qualLegs=2;
+ if(official){e.drawSource='UEFA-Auslosung zur EURO 2028';e.drawSlots=official.slots}
+ else if(auto)e.autoHost=host}}else if(final){let name=y%4===0?'Europameisterschaft':'Weltmeisterschaft',n=y%4===0?24:48;let prev=s.history.filter(e=>e.year===y-1&&e.kind==='qual'&&e.name.startsWith(n===24?'EM':'WM'));let ids=prev.flatMap(e=>e.qualified||[]);if(ids.length!==n){let quotas=n===24?{UEFA:24}:{UEFA:16,CONMEBOL:6,CAF:10,AFC:9,CONCACAF:6,OFC:1};ids=Object.entries(quotas).flatMap(([r,q])=>s.teams.filter(t=>t.region===r).sort((a,b)=>b.points-a.points).slice(0,q).map(t=>t.id))}let host=s.hosts?.[name+':'+y];if(!host){host=ids[Math.floor(rng()*ids.length)];(s.hosts??={})[name+':'+y]=host}if(n===24&&y===2028&&prev.some(e=>e.drawSource)&&!ids.includes(host)){host=['GB-ENG','GB-SCT','GB-WLS','IE'].find(id=>ids.includes(id))||ids[0];(s.hosts??={})[name+':'+y]=host}if(!ids.includes(host)){let region=s.teams.find(t=>t.id===host).region;let i=ids.findLastIndex(id=>s.teams.find(t=>t.id===id).region===region);ids[i<0?ids.length-1:i]=host}let e=add(name,splitN(mix(ids,rng),n/4),'final',n,['06-12','06-17','06-22']);e.host=host;}else{if(!s.tiers){let ids=[...eu].sort((a,b)=>s.teams.find(t=>t.id===b).r-s.teams.find(t=>t.id===a).r);s.tiers=[ids.slice(0,16),ids.slice(16,32),ids.slice(32,48),ids.slice(48)]}const official=y===2026?nationsDraw2026N:null;
+ if(official)s.tiers=official.map(groups=>groups.flat());
+ let sets=official?official.flat():s.tiers.flatMap(ids=>splitN(mix(ids,rng),Math.ceil(ids.length/4)));
+ let e=add('Nations League',sets,'nl',0,dates,true);
+ e.tierGroups=official?official.map(groups=>groups.length):s.tiers.map(ids=>Math.ceil(ids.length/4));
+ if(official)e.drawSource='UEFA-Auslosung Nations League 2026/27';
+ e.format=2}
 // Nations League also in tournament years, after the summer finals.
 if(final){if(!s.tiers){let ids=[...eu].sort((a,b)=>s.teams.find(t=>t.id===b).r-s.teams.find(t=>t.id===a).r);s.tiers=[ids.slice(0,16),ids.slice(16,32),ids.slice(32,48),ids.slice(48)]}let counts=s.tiers.map(ids=>Math.ceil(ids.length/4));let e=add('Nations League',s.tiers.flatMap((ids,i)=>splitN(mix(ids,rng),counts[i])),'nl',0,dates.slice(4),true);e.tierGroups=counts;e.format=2}
 for(const f of continentalFormatsN){
@@ -61,7 +149,7 @@ function roundNameN(n){return ({16:'Sechzehntelfinale',8:'Achtelfinale',4:'Viert
 if(typeof module!=='undefined')Object.assign(module.exports,{groupStatsN,roundNameN});
 
 function groupLabelN(e,gi){if((e.kind==='nl'||e.kind==='cnl')&&e.tierGroups){let offset=0;for(let i=0;i<e.tierGroups.length;i++){if(gi<offset+e.tierGroups[i])return 'Liga '+String.fromCharCode(65+i)+' · Gruppe '+(gi-offset+1);offset+=e.tierGroups[i]}}return 'Gruppe '+String.fromCharCode(65+gi)}
-function phaseLabelN(e,d){return d.label||(d.phase==='ko'?roundNameN(d.pairs.length):d.phase==='friendly'?'Freundschaftsspiele':'Gruppenphase · Spieltag '+(1+Math.max(0,...e.groups.map(g=>Math.floor(g.games.length/Math.max(1,Math.floor(g.rows.length/2)))))))}
+function phaseLabelN(e,d){return d.label||(d.phase==='ko'?roundNameN(d.pairs.length):d.phase==='friendly'?'Freundschaftsspiele':qualificationDayN(e,Math.max(0,...e.groups.map(g=>Math.floor(g.games.length/Math.max(1,Math.floor(g.rows.length/2)))))))}
 function groupedMatchesN(ms){let groups=new Map();for(let m of ms){let k=m.group||'Begegnungen';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(m)}return [...groups]}
 if(typeof module!=='undefined')Object.assign(module.exports,{groupedMatchesN,groupLabelN});
 
@@ -72,7 +160,7 @@ if(typeof module!=='undefined')Object.assign(module.exports,{favoritesN,toggleFa
 
 // Reconstruct completed group rounds from the same deterministic round-robin schedule.
 function competitionDaysN(e,pending){let days=[];
-let counts=e.groups.map(g=>Math.floor(g.rows.length/2));let completed=Math.max(0,...e.groups.map((g,i)=>Math.ceil(g.games.length/Math.max(1,counts[i]))));for(let j=0;j<completed;j++){let games=e.groups.flatMap((g,i)=>g.games.slice(j*counts[i],(j+1)*counts[i]).map(m=>({...m,group:groupLabelN(e,i)})));if(games.length)days.push({title:'Gruppenphase · Spieltag '+(j+1),played:true,games})}for(let [ri,r] of e.rounds.entries())days.push({title:e.roundLabels?.[ri]||((e.kind==='final'||e.kind==='nl'||e.kind==='cnl')?roundNameN(r.length):'Freundschaftsspiele'),played:true,games:r});let next=completed;for(let d of pending){days.push({title:d.label||(d.phase==='group'?'Gruppenphase · Spieltag '+(++next):d.phase==='ko'?roundNameN(d.pairs.length):'Freundschaftsspiele'),date:d.date,played:false,games:d.pairs.map(p=>({...p,venue:venueN(e,d,p),group:d.phase==='group'?groupLabelN(e,p.gi):'',x:'–',y:'–'}))})}return days}
+let counts=e.groups.map(g=>Math.floor(g.rows.length/2));let completed=Math.max(0,...e.groups.map((g,i)=>Math.ceil(g.games.length/Math.max(1,counts[i]))));for(let j=0;j<completed;j++){let games=e.groups.flatMap((g,i)=>g.games.slice(j*counts[i],(j+1)*counts[i]).map(m=>({...m,group:groupLabelN(e,i)})));if(games.length)days.push({title:qualificationDayN(e,j),played:true,games})}for(let [ri,r] of e.rounds.entries())days.push({title:e.roundLabels?.[ri]||((e.kind==='final'||e.kind==='nl'||e.kind==='cnl')?roundNameN(r.length):'Freundschaftsspiele'),played:true,games:r});let next=completed;for(let d of pending){days.push({title:d.label||(d.phase==='group'?qualificationDayN(e,next++):d.phase==='ko'?roundNameN(d.pairs.length):'Freundschaftsspiele'),date:d.date,played:false,games:d.pairs.map(p=>({...p,venue:venueN(e,d,p),group:d.phase==='group'?groupLabelN(e,p.gi):'',x:'–',y:'–'}))})}return days}
 if(typeof module!=='undefined')module.exports.competitionDaysN=competitionDaysN;
 
 // Annual snapshots: older saves start recording at their actual current year.
