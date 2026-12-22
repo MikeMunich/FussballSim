@@ -166,7 +166,7 @@ if(typeof module!=='undefined')module.exports.competitionDaysN=competitionDaysN;
 // Annual snapshots: older saves start recording at their actual current year.
 function recordStrengthN(s,year){if(!s.strengthHistory)s.strengthHistory={};if(!s.strengthHistory[year])s.strengthHistory[year]=Object.fromEntries(s.teams.map(t=>[t.id,t.r]));}
 function strengthSeriesN(s,id){return Object.entries(s.strengthHistory||{}).filter(([y,v])=>Number.isFinite(v[id])).map(([y,v])=>({year:+y,r:v[id]})).sort((a,b)=>a.year-b.year);}
-function nationHistoryN(s,id){return s.history.flatMap(e=>{let gi=e.groups.findIndex(g=>g.rows.some(r=>r.id===id));let ms=e.groups.flatMap(g=>g.games).concat(e.rounds.flat()).filter(m=>m.a===id||m.b===id);if(gi<0&&!ms.length)return [];let wins=0,draws=0,losses=0,gf=0,ga=0;for(let m of ms){let a=m.a===id,x=a?m.x:m.y,y=a?m.y:m.x;gf+=x;ga+=y;if(x>y)wins++;else if(x===y)draws++;else losses++;}let last=e.rounds.filter(r=>r.some(m=>m.a===id||m.b===id)).at(-1);let result=e.winner===id?'Sieger':e.kind==='qual'?(e.qualified?.includes(id)?'Qualifiziert':'Nicht qualifiziert'):(e.kind==='final'||e.kind==='nl'||e.kind==='cnl')&&last?(e.roundLabels?.[e.rounds.indexOf(last)]||roundNameN(last.length)):gi>=0?'Gruppenphase':'Teilnahme';return [{year:e.year,name:e.name,group:gi>=0?groupLabelN(e,gi):'',rank:gi>=0?rankN(e.groups[gi].rows).findIndex(r=>r.id===id)+1:null,result,played:ms.length,wins,draws,losses,gf,ga}];});}
+function nationHistoryN(s,id){return historyEventsN(s).reverse().flatMap(e=>{let gi=e.groups.findIndex(g=>g.rows.some(r=>r.id===id));let ms=e.groups.flatMap(g=>g.games).concat(e.rounds.flat()).filter(m=>m.a===id||m.b===id);if(gi<0&&!ms.length&&!e.qualified?.includes(id))return [];let wins=0,draws=0,losses=0,gf=0,ga=0;for(let m of ms){let a=m.a===id,x=a?m.x:m.y,y=a?m.y:m.x;gf+=x;ga+=y;if(x>y)wins++;else if(x===y)draws++;else losses++;}let result=nationTournamentResultN(e,id);return [{year:e.year,name:e.name,group:gi>=0?groupLabelN(e,gi):'',rank:gi>=0?rankN(e.groups[gi].rows).findIndex(r=>r.id===id)+1:null,result,played:ms.length,wins,draws,losses,gf,ga}];});}
 if(typeof module!=='undefined')Object.assign(module.exports,{recordStrengthN,strengthSeriesN,nationHistoryN});
 
 function allTimeN(s,name){let rows=new Map();let get=id=>{if(!rows.has(id))rows.set(id,{id,sp:0,w:0,d:0,l:0,gf:0,ga:0,p:0,titles:0});return rows.get(id)};for(let e of [...s.history,...(s.calendar?.events||[])].filter(e=>e.name===name)){if(e.winner)get(e.winner).titles++;for(let m of e.groups.flatMap(g=>g.games).concat(e.rounds.flat())){let a=get(m.a),b=get(m.b);a.sp++;b.sp++;a.gf+=m.x;a.ga+=m.y;b.gf+=m.y;b.ga+=m.x;if(m.x>m.y){a.w++;b.l++;a.p+=3}else if(m.x<m.y){b.w++;a.l++;b.p+=3}else{a.d++;b.d++;a.p++;b.p++}}}return [...rows.values()].sort((a,b)=>b.p-a.p||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf||a.id.localeCompare(b.id))}
@@ -229,3 +229,53 @@ function activeUpcomingN(s){return upcomingN(s).filter(d=>followsN(s,d.name))}
 function skipAutomaticN(s,rng=Math.random,limit=500){let count=0,startYear=s.year;while(count<limit&&s.year===startYear&&!activeUpcomingN(s).length){nextN(s,rng);count++}return count}
 function prepareFollowLiveN(s,rng=Math.random){let l=prepareLiveN(s,rng),indices=l.day.results.map((r,i)=>followsN(s,r.name)?i:-1).filter(i=>i>=0);return {...l,day:{...l.day,results:indices.map(i=>l.day.results[i])},goals:indices.map(i=>l.goals[i]),endMinute:indices.some(i=>l.day.results[i].games.some(m=>m.extra))?120:90}}
 if(typeof module!=='undefined')Object.assign(module.exports,{followCompetitionsN,followKeyN,followsN,activeUpcomingN,skipAutomaticN,prepareFollowLiveN});
+
+function tournamentPlacementsN(event){
+ const rounds=event.rounds||[];
+ const labels=event.roundLabels||[];
+ const known=label=>rounds[labels.indexOf(label)];
+ const last=rounds.at(-1);
+ const final=event.finalMatch||known('Finale')?.[0]||
+   (!labels.length&&last?.length===1?last[0]:null);
+ const loser=(game,winner=game?.winner)=>game&&winner
+   ?game.a===winner?game.b:game.b===winner?game.a:null
+   :null;
+ const bronze=known('Spiel um Platz 3')?.[0];
+ const third=event.third||bronze?.winner;
+ const semifinal=known('Halbfinale')||(!labels.length&&rounds.at(-2)?.length===2?rounds.at(-2):[]);
+ const semifinalists=semifinal.map(game=>loser(game)).filter(Boolean);
+ const fourth=loser(bronze,third)||(semifinalists.length===2&&semifinalists.includes(third)
+   ?semifinalists.find(id=>id!==third):null);
+ return {places:[event.winner,loser(final,event.winner),third,fourth],semifinalists};
+}
+
+function nationTournamentResultN(event,id){
+ if(event.kind==='qual'){
+  if(!event.qualified)return 'Qualifikation läuft';
+  return event.qualified.includes(id)?'Qualifiziert':'Nicht qualifiziert';
+ }
+ if(!['final','nl','cnl'].includes(event.kind))return 'Teilnahme';
+ const {places,semifinalists}=tournamentPlacementsN(event);
+ const place=places.indexOf(id);
+ if(place>=0)return ['Sieger','Platz 2','Platz 3','Platz 4'][place];
+ if(semifinalists.includes(id))return 'Halbfinale';
+ for(let i=event.rounds.length-1;i>=0;i--){
+  const round=event.rounds[i];
+  const phase=event.roundLabels?.[i]||roundNameN(round.length);
+  if(!phase.startsWith('Relegation')&&round.some(game=>game.a===id||game.b===id))
+   return phase.replace(/ · (Hinspiel|Rückspiel)$/,'');
+ }
+ if(event.playoffResults?.some(result=>result.a===id||result.b===id))return 'Relegation';
+ return 'Gruppenphase';
+}
+
+function historyEventsN(state){
+ return [...state.history,...(state.calendar?.events||[]).filter(event=>event.winner||event.qualified)]
+   .sort((a,b)=>b.year-a.year);
+}
+
+function tournamentHistoryN(state){
+ return historyEventsN(state).filter(event=>event.winner&&['final','nl','cnl'].includes(event.kind));
+}
+
+if(typeof module!=='undefined')Object.assign(module.exports,{tournamentPlacementsN,nationTournamentResultN,tournamentHistoryN});
