@@ -4,7 +4,19 @@ const elN=id=>document.getElementById(id),msgN=t=>{elN('statusN').textContent=t;
 function clientN(){return window.parent!==window?window.parent.nationalCloudClient32?.():null}
 async function userN(){let c=clientN();if(!c)throw Error('Bitte über das gemeinsame Startmenü anmelden.');let {data,error}=await c.auth.getUser();if(error||!data?.user)throw Error('Bitte anmelden.');let owner=window.parent.nationalOwner32?.();if(owner&&owner!==data.user.id)throw Error('Benutzerkonto gewechselt.');return [c,data.user.id]}
 function validateN(v){let expected=freshN().teams.map(t=>t.id).sort().join(',');if(v?.version!==1||!Number.isInteger(v.year)||!Array.isArray(v.history)||!Array.isArray(v.teams)||v.teams.map(t=>t.id).sort().join(',')!==expected||v.teams.some(t=>!Number.isFinite(t.r)||!Number.isFinite(t.points)))throw Error('Ungültiger Nationalmannschaftsspielstand.');return v}
-async function taskN(fn){if(live){msgN('Bitte zuerst den Live-Spieltag abschließen.');return}if(busyN){msgN('Bitte warte, bis der laufende Vorgang abgeschlossen ist.');return}busyN=true;try{await fn()}catch(e){msgN(e.message||String(e))}finally{busyN=false}}
+async function taskN(fn){
+ if(live){msgN('Bitte zuerst den Live-Spieltag abschließen.');return}
+ if(busyN){msgN('Bitte warte, bis der laufende Vorgang abgeschlossen ist.');return}
+ busyN=true;
+ try{
+  if(typeof updateFollowControlsN==='function')updateFollowControlsN();
+  await fn();
+ }catch(e){msgN(e.message||String(e))}
+ finally{
+  busyN=false;
+  if(typeof updateFollowControlsN==='function')updateFollowControlsN();
+ }
+}
 async function listInnerN(){let [c,u]=await userN();let data;let shared=window.parent?.nationalSharedRows32;if(shared){data=(await shared(c,u)).filter(r=>r.game_version===tagN)}else{let result=await c.from('game_saves').select('id,name,revision,updated_at').eq('user_id',u).eq('game_version',tagN).order('updated_at',{ascending:false});if(result.error)throw result.error;data=result.data||[]}let sel=elN('listN');sel.replaceChildren(...data.map(r=>new Option(r.name+(r.updated_at&&window.parent?.nationalCloudDate32?' · '+window.parent.nationalCloudDate32(r.updated_at):''),r.id)));if(bindingN)sel.value=bindingN.id;return data}
 function cloudListN(){return taskN(async()=>{await listInnerN();msgN(bindingN?'Automatisches Speichern aktiv.':'Du kannst einen neuen Spielstand speichern oder einen vorhandenen laden.')})}
 function cloudNewN(){return taskN(async()=>{let [c,u]=await userN(),name=elN('nameN').value.trim();if(!name)throw Error('Bitte Namen eingeben.');let {data,error}=await c.from('game_saves').insert({user_id:u,name,game_version:tagN,game_data:{kind:'national',state:s}}).select('id,revision').single();if(error)throw error;bindingN={id:data.id,revision:data.revision,user:u};pendingN=false;await listInnerN();msgN('Spielstand gespeichert. Automatisches Speichern ist aktiv.')})}
